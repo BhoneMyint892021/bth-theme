@@ -1,0 +1,6 @@
+# Approved design files and the price sheet extract: reference only, never
+# deployed (the import reads its own copy in data/).
+design-reference/
+
+# Local test output.
+tests/output/

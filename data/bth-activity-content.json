@@ -1,0 +1,1388 @@
+{
+ "source": "TB \"ACTIVITIES EMAIL TEMPLATES\" (Asana), extracted 30 Oct 2026; converted by tools/convert-tb-templates.py",
+ "rules": "No prices, VAT, pax or rates from the templates. Emojis → icons. Site names. Lengths: the template length is the site length (Ben, 30 Oct 2026).",
+ "activities": {
+  "ultimate-trail": {
+   "lead": "Get ready for the ultimate Bangkok adventure where the best of every trail comes together for an unforgettable journey!",
+   "about": "The Ultimate Trail is our best-of experience from Bangkok Treasure Hunts, combining the finest elements of our cultural, sporty, and culinary trails into one seamless adventure. Participants are divided into teams and use creativity and team cohesion to win games and challenges rooted in Thai culture. Along the way they manage budgets, brainstorm, make strategic decisions, choose their transport carefully, spot bonus challenges, and answer general knowledge quizzes. All activities are led by local experts who love to share their passions. It is backed by 25 years of gamification expertise.",
+   "stages": [
+    {
+     "title": "Team Briefing & Identity Creation",
+     "text": "Participants are divided into teams, and each brainstorms a unique identity with a team name, cheers, and a fun mascot, building camaraderie and team spirit.",
+     "icon": "search"
+    },
+    {
+     "title": "Market Scavenger Hunt",
+     "text": "Teams receive a limited budget and race through a bustling local fresh market to find specific ingredients, blending teamwork, budget management, and quick decision-making.",
+     "icon": "cart"
+    },
+    {
+     "title": "Tuk-Tuk Race",
+     "text": "Teams hop into iconic tuk-tuks for a thrilling race through the city, full of speed, fun, and Bangkok’s vibrant energy.",
+     "icon": "car"
+    },
+    {
+     "title": "Traditional Cooking Class",
+     "text": "At a traditional Isaan restaurant in front of a riverside temple, teams learn to cook authentic Thai dishes guided by local chefs.",
+     "icon": "utensils"
+    },
+    {
+     "title": "Boat Journey",
+     "text": "Teams cross the Chao Phraya River on a scenic boat ride, uncovering hidden gems and enjoying the peaceful waters.",
+     "icon": "boat"
+    },
+    {
+     "title": "Pink Egg Challenge",
+     "text": "Participants take on the mysterious century egg in a fun cultural puzzle that encourages teamwork and creativity.",
+     "icon": "puzzle"
+    },
+    {
+     "title": "Bicycle Exploration in Bang Krachao",
+     "text": "Teams cycle through the lush “Green Lungs of Bangkok,” completing fun challenges in a serene environment.",
+     "icon": "bike"
+    },
+    {
+     "title": "Thai Boxing Initiation",
+     "text": "Teams learn basic Thai boxing moves and techniques in an engaging, hands-on session.",
+     "icon": "zap"
+    },
+    {
+     "title": "Thai Dancing Initiation",
+     "text": "An energetic instructor guides everyone through traditional Thai dance moves, ensuring a lot of fun.",
+     "icon": "music"
+    },
+    {
+     "title": "Awards & Recognition",
+     "text": "The adventure ends with an awards ceremony where winning teams receive trophies and medals.",
+     "icon": "award"
+    }
+   ],
+   "included": [
+    "25 years of gamification expertise and experience",
+    "Color bandanas for each participant and team",
+    "Budget for transportation within the race and for purchasing items during challenges",
+    "Professional game masters and facilitators to animate and keep the energy high",
+    "Facilitators on-site with each team at all times",
+    "All transportation within the race, including private boats and golf carts as needed",
+    "Venue bookings for all activities, indoor and outdoor, with no hidden costs",
+    "Raincoats in case of rain",
+    "Medals and trophies for the winning teams",
+    "A first aid kit with each game master",
+    "Free photos and videos during the event, including a complimentary video teaser",
+    "All equipment and activities used during the event"
+   ],
+   "why": "Ideal for teams who want the complete Bangkok experience: three distinct areas, from a bustling fresh market and a serene riverside neighborhood to a tranquil green oasis, with minimal travel time, maximum adventure, and lasting memories.",
+   "who": "",
+   "schedule": [],
+   "length": "Approx. 4 hours"
+  },
+  "hybrid-ultimate-trail": {
+   "lead": "Get ready for the ultimate Bangkok adventure, now with a comfortable indoor twist for those who prefer shade and coolness!",
+   "about": "The Hybrid Ultimate Trail is our best-of experience, combining the finest elements from all our themed trails, cultural, sporty, and culinary, into one seamless adventure, thoughtfully designed for comfort and versatility. Participants begin with exciting outdoor experiences, including a vibrant market scavenger hunt, a tuk-tuk race through Bangkok’s lively streets, and a traditional Thai cooking class at a riverside temple. To ensure maximum comfort for all participants, the adventure then transitions to an indoor venue, just five minutes away via air-conditioned VIP buses or minivans, where teams continue the fun with engaging cultural workshops such as Thai boxing, Thai dancing, and Thai massage initiations.\n\nThis unique combination of outdoor discovery and indoor comfort makes the Hybrid Ultimate Trail a complete Bangkok journey that blends exploration, teamwork, and authentic cultural immersion. It’s the perfect balance of energy, creativity, and relaxation: an unforgettable adventure tailored for everyone.",
+   "stages": [
+    {
+     "title": "Team Briefing & Identity Creation",
+     "text": "Kick off with an interactive team briefing where participants create their team identity, including a name, cheer, and mascot to build strong team spirit.",
+     "icon": "search"
+    },
+    {
+     "title": "Market Scavenger Hunt",
+     "text": "Start the adventure in Bangkok’s vibrant local market. Teams receive a limited budget to complete challenges, interact with vendors, and find specific ingredients.",
+     "icon": "cart"
+    },
+    {
+     "title": "Tuk-Tuk Race",
+     "text": "Hop on colorful tuk-tuks for a fast-paced transfer to the next location, blending fun, local flavor, and excitement.",
+     "icon": "car"
+    },
+    {
+     "title": "Traditional Cooking Class at a Riverside Temple",
+     "text": "At a temple-side restaurant, participants learn to cook authentic Thai dishes under the guidance of local chefs, immersing themselves in Thailand’s culinary culture.",
+     "icon": "utensils"
+    },
+    {
+     "title": "VIP Transfer to Indoor Venue",
+     "text": "After the outdoor activities, participants enjoy a short transfer by air-conditioned VIP bus or minivan to the indoor venue for the next phase of the adventure.",
+     "icon": "car"
+    },
+    {
+     "title": "Thai Boxing Initiation",
+     "text": "Unleash your energy in a fun and dynamic Muay Thai session guided by professional trainers—perfect for team bonding and friendly competition.",
+     "icon": "zap"
+    },
+    {
+     "title": "Thai Massage Initiation",
+     "text": "Experience Thai culture through a relaxing yet interactive Thai massage initiation led by professional masseuses, promoting connection and well-being.",
+     "icon": "heart"
+    },
+    {
+     "title": "Thai Dancing Challenge",
+     "text": "Bring out your creativity and rhythm with a Thai dance initiation, filled with laughter and cultural charm.",
+     "icon": "music"
+    },
+    {
+     "title": "Awards & Recognition",
+     "text": "End the day with a lighthearted award ceremony celebrating teamwork, creativity, and performance with medals and trophies for the winning teams.",
+     "icon": "award"
+    }
+   ],
+   "included": [],
+   "why": "Explore three vibrant sides of Bangkok, from the bustling market to the riverside temple and the comfort of an indoor cultural venue, ensuring minimal travel time, maximum fun, and the perfect balance between culture and comfort.",
+   "who": "",
+   "schedule": [],
+   "length": "Approx. 4 hours"
+  },
+  "gastro-trail": {
+   "lead": "Are you ready to embark on a unique food adventure that blends teamwork, strategy, and Thai gastronomy?",
+   "about": "The Gastro Trail is an immersive team-building experience that reveals every aspect of Thai gastronomy. Participants will explore Bangkok’s culinary world by:\n- Buying Ingredients: Discovering local markets and sourcing ingredients like locals.\n- Cooking: Preparing a traditional Thai dish in a temple setting.\n- Blindfolded Tasting: Elevating your palate with a fun challenge to identify ingredients.\n- Food Presentation: Showcasing the art of Thai dish presentation through fruit carving or lotus flower folding.\n- Ordering in Thai: Learning to order your favorite Thai dishes in the local language.",
+   "stages": [
+    {
+     "title": "Team Briefing & Identity Creation",
+     "text": "Begin with a dynamic team briefing, forming unique identities and fostering collaboration.",
+     "icon": "search"
+    },
+    {
+     "title": "Market Scavenger Hunt",
+     "text": "Explore Bangkok’s largest fresh market, sourcing ingredients and engaging with local vendors.",
+     "icon": "cart"
+    },
+    {
+     "title": "Cooking Traditional Thai Dishes",
+     "text": "Head to a temple for a hands-on cooking session, learning authentic techniques.",
+     "icon": "utensils"
+    },
+    {
+     "title": "Blindfolded Tasting Challenge",
+     "text": "Elevate your palate with a fun tasting game, identifying ingredients blindfolded.",
+     "icon": "eye"
+    },
+    {
+     "title": "Dynamic Transportation",
+     "text": "Experience various modes of transport to keep the adventure engaging: Tuk-Tuk Rides from the market to the cooking temple. Boat Rides from the temple to the blindfolded tasting location. Bicycle Rides from the tasting spot to the final restaurant, with options for lunch.",
+     "icon": "car"
+    },
+    {
+     "title": "Food Presentation",
+     "text": "Demonstrate creativity with fruit carving or lotus flower folding, perfecting the art of presentation.",
+     "icon": "sparkle"
+    },
+    {
+     "title": "Ordering in Thai",
+     "text": "Gain practical language skills by learning how to order Thai dishes in the local language.",
+     "icon": "chat"
+    },
+    {
+     "title": "Trophy Awards",
+     "text": "Celebrate the adventure’s conclusion with medals and trophies for the winning teams.",
+     "icon": "award"
+    }
+   ],
+   "included": [
+    "Entrance to the venues and activities",
+    "All equipment and activities used during the event",
+    "Bottled water and refreshing towels",
+    "Professional facilitators on-site with each team at all times",
+    "25 years of gamification expertise and experience",
+    "Color bandanas for each participant and team",
+    "Budget for transportation and item purchases",
+    "Professional game masters and facilitators to keep energy high",
+    "Raincoats provided in case of rain",
+    "Medals and trophies for the winning teams",
+    "All transportation within the adventure, including tuk-tuks, boats, and bicycles",
+    "Venue bookings for all activities, ensuring no hidden costs",
+    "First aid kit with each game master for safety",
+    "Free photos and videos during the event, including a complimentary video teaser"
+   ],
+   "why": "",
+   "who": "",
+   "schedule": [],
+   "length": "Approx. 4 hours"
+  },
+  "cultural-trail": {
+   "lead": "Step off the beaten path and experience the real Bangkok through authentic cultural encounters and interactive challenges!",
+   "about": "The Cultural Trail is an immersive team-building experience that takes participants beyond the tourist landmarks into the heart of Thai life and culture. This adventure is designed to connect teams with local traditions, hidden neighborhoods, and the authentic rhythm of Bangkok through hands-on activities and fun challenges. Participants will explore temples, local markets, and community areas while learning Thai customs in a playful and interactive way. Perfect for those seeking an experience that blends teamwork, cultural discovery, and genuine connection with the local community.",
+   "stages": [
+    {
+     "title": "Team Briefing & Identity Creation",
+     "text": "Start the adventure with an engaging team briefing. Participants will form their teams, create their identity, and receive the first mission envelope.",
+     "icon": "search"
+    },
+    {
+     "title": "Authentic Cultural Exploration",
+     "text": "Venture into Bangkok’s lesser-known neighborhoods, visiting temples, traditional houses, and local markets that showcase the city’s heritage.",
+     "icon": "temple"
+    },
+    {
+     "title": "Local Market Experience",
+     "text": "Meet local vendors, learn about Thai ingredients, and complete interactive challenges that encourage engagement and cultural understanding.",
+     "icon": "cart"
+    },
+    {
+     "title": "Cultural Workshops",
+     "text": "Participate in hands-on activities such as flower folding, Thai dancing, or traditional crafts, guided by local artisans and experts.",
+     "icon": "sparkle"
+    },
+    {
+     "title": "Tuk-Tuk or Boat Transfers",
+     "text": "Enjoy scenic transfers between locations in Bangkok’s most iconic modes of transport, keeping travel times short and fun.",
+     "icon": "car"
+    },
+    {
+     "title": "Awards Ceremony",
+     "text": "End the day with an award ceremony recognizing creativity, teamwork, and enthusiasm.",
+     "icon": "award"
+    }
+   ],
+   "included": [
+    "25 years of gamification expertise and experience",
+    "Color bandanas for each participant and team",
+    "Budget for transportation within the race and for purchasing items during challenges",
+    "All the equipment and activities used during the event",
+    "Bottled water for each participant",
+    "Professional game masters and facilitators to animate and keep the energy high (1 per team)",
+    "One validator per team on WhatsApp to validate the challenges submitted by participants",
+    "Raincoats provided in case of rain",
+    "Medals and trophies for the winning teams",
+    "All transportation during the race (Tuk-Tuk, Boat, etc.)",
+    "Venue bookings for all activities, including temples, workshops, and local venues, ensuring no hidden costs",
+    "A first aid kit with each game master for safety",
+    "Free photos and videos during the event, including a complimentary video teaser for lasting memories"
+   ],
+   "why": "The Cultural Trail is ideal for groups wanting a deeper connection with Thailand’s traditions, people, and spirit. It offers the perfect balance between cultural immersion, fun competition, and meaningful interaction, ensuring a memorable day for every participant.",
+   "who": "",
+   "schedule": [],
+   "length": "Approx. 3.5 hours"
+  },
+  "sport-trail": {
+   "lead": "Get ready to play, compete, and connect through Thailand’s most iconic sports in this fun and high-energy team adventure!",
+   "about": "The Sport Trail is an action-packed, team-building experience that blends fitness, fun, and Thai culture. Designed for teams that love competition and energy, this adventure invites participants to take part in traditional Thai sports and cultural games while testing teamwork, communication, and strategy. From petanque to Muay Thai and Thai dancing, every activity offers a unique way to connect, laugh, and challenge your colleagues. It’s not just about winning—it’s about teamwork, spirit, and shared success in a lively, outdoor atmosphere.",
+   "stages": [
+    {
+     "title": "Team Briefing & Identity Creation",
+     "text": "Kick off the event with an energetic team briefing, where teams design their identity, chant, and strategy before the games begin.",
+     "icon": "search"
+    },
+    {
+     "title": "Thai Boxing Challenge (Muay Thai)",
+     "text": "Learn Thailand’s national sport with fun and safe Muay Thai initiation sessions led by professional instructors.",
+     "icon": "zap"
+    },
+    {
+     "title": "Takraw (Thai Foot Volleyball)",
+     "text": "Try your agility and coordination in this iconic Thai sport that combines soccer, volleyball, and martial arts moves.",
+     "icon": "target"
+    },
+    {
+     "title": "Petanque Competition",
+     "text": "Show precision and teamwork in a friendly petanque match—simple to learn, yet challenging to master!",
+     "icon": "target"
+    },
+    {
+     "title": "Thai Dancing Challenge",
+     "text": "Step into the rhythm of Thailand’s cultural heritage with a Thai dancing initiation full of laughter and coordination.",
+     "icon": "music"
+    },
+    {
+     "title": "Obstacle & Relay Games",
+     "text": "Complete team challenges and light obstacle courses that test strategy, communication, and teamwork.",
+     "icon": "zap"
+    },
+    {
+     "title": "Award Ceremony",
+     "text": "Wrap up the trail with a fun and uplifting award ceremony, celebrating the best performances and team spirit.",
+     "icon": "award"
+    }
+   ],
+   "included": [
+    "25 years of gamification expertise and experience",
+    "Color bandanas for each participant and team",
+    "Budget for transportation within the race and for purchasing items during challenges",
+    "All the equipment and activities used during the event",
+    "Bottled water for each participant",
+    "Professional game masters and facilitators to animate and keep the energy high (1 per team)",
+    "One validator per team on WhatsApp to validate the challenges submitted by participants",
+    "Raincoats provided in case of rain",
+    "Medals and trophies for the winning teams",
+    "All transportation during the event (if required)",
+    "Venue bookings for all activities, including indoor and outdoor spaces, ensuring no hidden costs",
+    "A first aid kit with each game master for safety",
+    "Free photos and videos during the event, including a complimentary video teaser for lasting memories"
+   ],
+   "why": "The Sport Trail is ideal for companies and teams looking for a lively and engaging experience that blends fitness, fun, and Thai culture. Whether you’re sporty or just eager to enjoy some outdoor fun, this trail guarantees an unforgettable day of laughter, learning, and bonding.",
+   "who": "",
+   "schedule": [],
+   "length": "Approx. 4 hours"
+  },
+  "night-trail": {
+   "lead": "Explore Bangkok’s vibrant night scene, engage in fun challenges, and end the day with dinner and karaoke by the riverside!",
+   "about": "The Night Trail is a specially designed evening team-building experience that immerses participants in Thai culture after the workday. Teams will enjoy a dynamic journey through Bangkok’s night scene, from flower markets to Thai dancing, and finally a fun dinner with cocktails and karaoke. Perfect for teams with tight schedules who want to start at 5 PM and enjoy an immersive evening of fun.",
+   "stages": [
+    {
+     "title": "Team Briefing & Ice-breaker",
+     "text": "Kick off the adventure by brainstorming a team name, selecting a captain, and creating a team identity to set the mood for the evening.",
+     "icon": "search"
+    },
+    {
+     "title": "Flower Market Visit",
+     "text": "Explore Thailand’s largest 24-hour flower market by the riverside. Teams complete scavenger missions, buy flowers for bracelet-making, and purchase roses to gift to strangers.",
+     "icon": "flower"
+    },
+    {
+     "title": "Ice Bucket Challenge",
+     "text": "Kick up the excitement with a fun ice bucket challenge at the market—a refreshing, playful team mission to get everyone laughing.",
+     "icon": "cup"
+    },
+    {
+     "title": "Random Acts of Kindness",
+     "text": "Teams give out roses to strangers along the way, spreading smiles and creating positive interactions with locals.",
+     "icon": "flower"
+    },
+    {
+     "title": "Thai Dancing in the Park",
+     "text": "Head to a park for a lively Thai dancing session with an energetic and humorous instructor, making it a memorable experience for all.",
+     "icon": "music"
+    },
+    {
+     "title": "Karaoke Practice",
+     "text": "Teams prepare for the evening’s karaoke session by practicing a chosen song, building confidence and teamwork.",
+     "icon": "mic"
+    },
+    {
+     "title": "Flower Bracelet Crafting",
+     "text": "Create beautiful flower bracelets with guidance from experts using flowers bought at the market.",
+     "icon": "flower"
+    },
+    {
+     "title": "Cocktail Class",
+     "text": "Learn to mix a signature Thai cocktail in a bucket, inspired by Thailand’s fun full moon parties.",
+     "icon": "cup"
+    },
+    {
+     "title": "Karaoke & Dinner",
+     "text": "Finish the trail at a riverside restaurant with a live band, where teams sing and enjoy a well-earned dinner in a beautiful, relaxed setting.",
+     "icon": "mic"
+    }
+   ],
+   "included": [
+    "25 years of gamification expertise and experience",
+    "Color bandanas for each participant and team",
+    "Budget for transportation within the race and for purchasing items during challenges",
+    "All the equipment and activities used during the event",
+    "Bottled water for each participant",
+    "Professional game masters and facilitators to animate and keep the energy high (1 per team)",
+    "One validator per team on WhatsApp to validate the challenges submitted by participants",
+    "Raincoats provided in case of rain",
+    "Medals and trophies for the winning teams",
+    "All transportation during the event (Tuk-Tuk, Boat, etc.)",
+    "Venue bookings for all activities, ensuring no hidden costs",
+    "A first aid kit with each game master for safety",
+    "Free photos and videos during the event, including a complimentary video teaser for lasting memories"
+   ],
+   "why": "The Night Trail is perfect for teams with busy schedules who want to explore Bangkok after work hours. It is ideal for groups located near the riverside, offering a seamless, fun, and immersive experience that highlights Thai culture and team bonding.",
+   "who": "",
+   "schedule": [],
+   "length": "Approx. 4 hours"
+  },
+  "night-food-tuk-tuk": {
+   "lead": "A fun, cultural, and delicious night experience for teams who want to explore Bangkok when the city comes alive",
+   "about": "The Night Food Tuk Tuk is the perfect solution for groups who want to explore Bangkok but only have evenings available. Since many parks and local areas close after sunset, this unique night experience allows participants to discover the city in a safe, fun, and culturally immersive way. It blends food tasting, night exploration, tuk-tuk rides, and gamified challenges to create the ideal after-seminar adventure. Teams travel by private tuk-tuk through vibrant districts, enjoy delicious local dishes, cook and taste Thai classics, complete fun missions, and experience Bangkok’s nightlife like true locals. It is the perfect mix of discovery, food, and team bonding.",
+   "stages": [
+    {
+     "title": "Private Tuk-Tuk Experience",
+     "text": "Each team enjoys its own private tuk-tuk and driver, making the journey dynamic, intimate, and fun.",
+     "icon": "car"
+    },
+    {
+     "title": "Papaya Salad Cooking Session",
+     "text": "Start your adventure at a charming restaurant along the Yodpiman flower market, where participants prepare the famous papaya salad.",
+     "icon": "utensils"
+    },
+    {
+     "title": "Night Atmosphere in Chinatown",
+     "text": "Enjoy a vibrant, beautifully lit street setting with iconic views, bustling energy, and an authentic Thai-Chinese ambiance.",
+     "icon": "lantern"
+    },
+    {
+     "title": "Chinatown Food Scavenger Hunt",
+     "text": "Teams receive a delicious bingo sheet and must explore Chinatown to find and taste specific dishes. Includes cultural challenges, food missions, and fun bonus tasks.",
+     "icon": "search"
+    },
+    {
+     "title": "Famous Dessert Challenge Hunt",
+     "text": "Teams receive a delicious dessert bingo sheet and must explore Chinatown to find and taste specific famous desserts. Includes cultural challenges, dessert missions, fun bonus tasks, and a trivia quiz on the background stories and history behind each dessert.",
+     "icon": "cup"
+    },
+    {
+     "title": "Fun Competition",
+     "text": "Points are earned throughout the journey, combining food discovery with playful challenges.",
+     "icon": "target"
+    },
+    {
+     "title": "Perfect Night Activity",
+     "text": "Ideal for groups who have daytime seminars and want to explore Bangkok safely and efficiently at night.",
+     "icon": "star"
+    }
+   ],
+   "included": [
+    "Private tuk-tuks for each team",
+    "All food tasting and cooking sessions",
+    "Fresh ingredients for the papaya salad workshop",
+    "Chinatown food missions and bingo sheets",
+    "Dessert shop scavenger hunt",
+    "Professional facilitators",
+    "Gamified scoring system",
+    "Medals and trophy for winning team",
+    "Bandanas for each participant",
+    "Free photos and videos",
+    "First aid kit with each game master",
+    "All workshop tools and materials",
+    "Raincoats in case of rain",
+    "Venue booking and coordination at each stop"
+   ],
+   "why": "Ideal for groups seeking a convenient and time-saving night experience that blends food, culture, teamwork, and exploration. This activity fits perfectly between the end of a seminar and dinner, allowing participants to enjoy Thai gastronomy while discovering Bangkok’s vibrant nightlife.",
+   "who": "Perfect for teams who want to explore Bangkok after a long workday, enjoy delicious Thai food, and experience a fun cultural adventure in the evening without needing a full day of activities.",
+   "schedule": [],
+   "length": "Approx. 3 hours"
+  },
+  "chao-phraya-boat-race": {
+   "lead": "Convenience meets excitement: race along the iconic Chao Phraya River, starting from your riverside hotel!",
+   "about": "The Chao Phraya Boat Race is the ultimate Amazing Race for those staying at riverside hotels, offering unparalleled convenience by starting right from your private pier. Each team races with their own long-tail boat and driver, immersing in vibrant markets, Thai culture, and fun challenges along the river. This race is the perfect blend of adventure and convenience, with seamless boat transfers between each challenge spot, ensuring minimal travel time and maximum fun.",
+   "stages": [
+    {
+     "title": "Team Briefing & Identity Creation",
+     "text": "Start with a lively team briefing on your private pier, where teams create their identity and get ready for the race ahead.",
+     "icon": "search"
+    },
+    {
+     "title": "Flower Market Challenge (Pak Khlong Talat)",
+     "text": "Visit the famous 24-hour flower market. Teams will purchase roses to gift along the way and gather flowers to create beautiful flower bracelets later. Budget management and vendor interactions make this a fun and strategic challenge.",
+     "icon": "flower"
+    },
+    {
+     "title": "Lotus Flower Folding (In front of a Temple)",
+     "text": "Teams will stop at a riverside temple to learn and practice the traditional art of folding lotus flowers, adding a cultural and creative element to the race.",
+     "icon": "flower"
+    },
+    {
+     "title": "Thai Boxing in the Park",
+     "text": "After traveling by boat to a park, teams will engage in a fun Thai boxing challenge, learning basic moves with the guidance of experienced instructors.",
+     "icon": "zap"
+    },
+    {
+     "title": "Thai Dancing in the Park",
+     "text": "Wrap up the challenges with Thai dancing at the same park, where teams will groove to traditional Thai rhythms under the guidance of local instructors.",
+     "icon": "music"
+    },
+    {
+     "title": "Awards Ceremony",
+     "text": "End the race with a joyful awards ceremony back at a riverside venue, celebrating the teamwork and creativity of all participants.",
+     "icon": "award"
+    }
+   ],
+   "included": [
+    "All the equipment and activities used during the race",
+    "The budgets for each team to be used during the race",
+    "A bottle of water and a cold refreshing towel for each participant",
+    "1 game master per team on-site to animate and engage participants",
+    "1 private boat driver per team to navigate and assist throughout the race",
+    "The private boat for each team for the entire race"
+   ],
+   "why": "This race is perfect for teams looking for a convenient, exciting, and culturally immersive experience. With private boats and minimal travel time, it's the ideal way to explore Bangkok’s river life while fostering teamwork and having fun.",
+   "who": "",
+   "schedule": [],
+   "length": "Approx. 3 hours"
+  },
+  "canal-boat-race": {
+   "lead": "Embark on an exhilarating long-tail boat adventure through Bangkok’s hidden canals, where culture, teamwork, and excitement flow together!",
+   "about": "The Canal Boat Race takes participants off the beaten path and into the heart of the city’s waterways for a thrilling team challenge. Using traditional long-tail boats, teams will explore Bangkok’s vibrant canals, uncover cultural treasures, and engage in exciting challenges that blend local traditions with friendly competition. This activity offers a perfect mix of adrenaline, culture, and teamwork as participants race through scenic canals, visit hidden temples, and connect with Thai culture in a fun and meaningful way. Ideal for corporate groups or private gatherings, this race ensures laughter, discovery, and lasting memories for everyone involved.",
+   "stages": [
+    {
+     "title": "Team Briefing & Identity Creation",
+     "text": "Kick off the adventure with an energizing team briefing where participants form groups, create team identities, and prepare strategies to conquer Bangkok’s waterways.",
+     "icon": "boat"
+    },
+    {
+     "title": "Team Challenge at Krachom Thong Temple",
+     "text": "Uncover hidden treasures and solve cultural clues in a thrilling temple challenge that blends history, teamwork, and quick thinking.",
+     "icon": "temple"
+    },
+    {
+     "title": "Shopping Challenge at Local Grocery Store",
+     "text": "Test your bargaining and budgeting skills as you navigate a local market to purchase essential items while staying within budget.",
+     "icon": "cart"
+    },
+    {
+     "title": "Scavenger Hunt at Wat Koh Temple",
+     "text": "Immerse yourself in local culture as teams complete creative and interactive challenges in this serene temple by the canal.",
+     "icon": "search"
+    },
+    {
+     "title": "Thai Dancing Challenge",
+     "text": "Join local instructors for a fun and engaging Thai dance initiation that brings smiles, rhythm, and laughter to the competition.",
+     "icon": "music"
+    },
+    {
+     "title": "Flower Folding Challenge at a Local Homestay",
+     "text": "Experience traditional Thai craftsmanship by learning the delicate art of flower folding, guided by expert locals in a warm community setting.",
+     "icon": "flower"
+    },
+    {
+     "title": "Orchid Farm Challenge",
+     "text": "Visit a charming orchid farm and take part in hands-on activities testing your knowledge, creativity, and teamwork amid Thailand’s famous blooms.",
+     "icon": "flower"
+    },
+    {
+     "title": "Awards Ceremony at Local Restaurant",
+     "text": "Celebrate the day’s achievements with refreshments, laughter, and prizes for the most creative and fastest teams.",
+     "icon": "award"
+    }
+   ],
+   "included": [
+    "All the equipment and activities used during the race",
+    "The budgets for each team to be used during the race",
+    "A bottle of water and a cold refreshing towel for each participant",
+    "1 game master per team on-site to animate and engage participants",
+    "1 private boat driver per team to navigate and assist throughout the race",
+    "The private boat for each team for the entire race"
+   ],
+   "why": "The Canal Boat Race is perfect for those seeking a unique, cultural, and action-filled team-building adventure. It combines discovery, fun, and strategy, all while gliding through Bangkok’s scenic canals for a truly unforgettable day.",
+   "who": "",
+   "schedule": [],
+   "length": "Approx. 4 hours"
+  },
+  "klong-toey-scavenger-hunt": {
+   "versions": {
+    "Compact": {
+     "lead": "Experience the vibrant heart of Bangkok in just one hour through a fun and fast-paced market challenge!",
+     "about": "The Compact version of our Klong Toey Scavenger Hunt is designed for groups with very limited time who still want to immerse themselves in the local culture. This fast and exciting challenge takes place entirely within Bangkok’s largest fresh market, Khlong Toei. Teams will engage in creative missions, interact with local vendors, and capture their journey through photos and videos, all within one thrilling hour. This compact adventure is perfect for those who want to experience the energy of Bangkok’s markets, engage with Thai culture, and foster teamwork in a short amount of time.",
+     "stages": [
+      {
+       "title": "Team Briefing & Identity Creation",
+       "text": "Begin with a quick team briefing where participants form teams, create their identity, and get ready for the challenge ahead.",
+       "icon": "search"
+      },
+      {
+       "title": "Market Adventure (Khlong Toei Market)",
+       "text": "The entire hunt takes place within the bustling Khlong Toei Market. Teams complete creative missions, interact with vendors, and immerse themselves in the lively atmosphere of Thailand’s largest fresh market.",
+       "icon": "cart"
+      },
+      {
+       "title": "Awards Ceremony",
+       "text": "Wrap up the experience with a short but cheerful awards ceremony, celebrating the teams’ creativity, teamwork, and speed.",
+       "icon": "award"
+      }
+     ],
+     "included": [
+      "All the equipment and activities used during the race",
+      "The budgets for each team to be used during the race",
+      "A bottle of water and a cold refreshing towel for each participant",
+      "One game master per team on-site to animate and engage participants",
+      "One validator per team on WhatsApp to validate the challenges submitted by participants"
+     ],
+     "why": "The compact scavenger hunt is the ideal choice for groups who are short on time but eager to engage in a fun, immersive activity. It offers a quick, dynamic experience that brings people together, highlighting the energy and charm of Bangkok’s local life.",
+     "length": "Approx. 1 hour"
+    },
+    "Intermediate": {
+     "lead": "Discover the hidden heart of Bangkok through a thrilling race of challenges, creativity, and cultural immersion!",
+     "about": "The Klong Toey Scavenger Hunt is the perfect experience for teams with limited time or tighter budgets who still want maximum fun and engagement. Designed to blend culture, adventure, and teamwork, this fast-paced activity takes participants through two vibrant, non-touristy areas of Bangkok, each revealing a different side of the city. Teams will race against time, completing creative missions and interacting with locals, all while capturing their journey through photos and videos. From bustling markets to peaceful riversides, this scavenger hunt is an unforgettable experience that combines friendly competition with authentic cultural discovery.",
+     "stages": [
+      {
+       "title": "Team Briefing & Identity Creation",
+       "text": "Kick off with a fun introduction and team briefing. Participants form groups, create team identities, and get ready for a day full of laughter, challenges, and discoveries.",
+       "icon": "search"
+      },
+      {
+       "title": "First Area – The Local Market Adventure (Khlong Toei Market)",
+       "text": "Unlock the vibrant energy of Bangkok’s largest fresh market. As teams complete their missions here, they’ll experience the bustling local life and interact with vendors.",
+       "icon": "cart"
+      },
+      {
+       "title": "Tuk-Tuk Adventure Ride",
+       "text": "Hop into Bangkok’s iconic tuk-tuks for a high-energy ride to your next destination. It’s the perfect way to experience the city’s pulse while racing against the clock!",
+       "icon": "car"
+      },
+      {
+       "title": "Second Area – The Riverside Local Life",
+       "text": "Unlock the tranquil riverside neighborhood, where participants can explore a local temple, alfresco food courts, and authentic community life while completing fun cultural challenges.",
+       "icon": "boat"
+      },
+      {
+       "title": "Awards Ceremony",
+       "text": "Conclude the adventure with a lively award ceremony celebrating creativity, teamwork, and speed. The winning team takes home the glory and bragging rights!",
+       "icon": "award"
+      }
+     ],
+     "included": [
+      "All the equipment and activities used during the race",
+      "The budgets for each team to be used during the race",
+      "Drinks & refreshments during the race",
+      "One game master per team on-site to animate and engage participants",
+      "One validator per team on WhatsApp to validate the challenges submitted by participants",
+      "All transportation during the race (Tuk-Tuk)"
+     ],
+     "why": "This scavenger hunt isn’t just about speed, it’s about unlocking and exploring two distinct areas of Bangkok, each offering unique cultural experiences and a chance to bond as a team. It’s a fun, immersive game that reveals the hidden gems of Bangkok. Perfect for groups seeking a short, dynamic, and affordable adventure, the Klong Toey Scavenger Hunt offers the ideal blend of fun, teamwork, and authentic cultural immersion. It’s designed to spark laughter, connection, and memorable moments for everyone involved.",
+     "length": "Approx. 1.5–2 hours"
+    },
+    "Complete": {
+     "lead": "Discover the hidden heart of Bangkok through a thrilling race of challenges, creativity, and cultural immersion!",
+     "about": "The Klong Toey Scavenger Hunt is the perfect experience for teams with limited time or tighter budgets who still want maximum fun and engagement. Designed to blend culture, adventure, and teamwork, this fast-paced activity takes participants through three vibrant, non-touristy areas of Bangkok, each revealing a different side of the city. Teams will race against time, completing creative missions and interacting with locals, all while capturing their journey through photos and videos. From bustling markets to peaceful riversides and green escapes, this scavenger hunt is an unforgettable experience that combines friendly competition with authentic cultural discovery.",
+     "stages": [
+      {
+       "title": "Team Briefing & Identity Creation",
+       "text": "Kick off with a fun introduction and team briefing. Participants form groups, create team identities, and get ready for a day full of laughter, challenges, and discoveries.",
+       "icon": "search"
+      },
+      {
+       "title": "First Area – The Local Market Adventure (Khlong Toei Market)",
+       "text": "Dive into the excitement of Bangkok’s largest fresh market! Navigate through colorful stalls, interact with local vendors, and complete your first missions amid the vibrant sounds and smells of the market.",
+       "icon": "cart"
+      },
+      {
+       "title": "Tuk-Tuk Adventure Ride",
+       "text": "Hop into Bangkok’s iconic tuk-tuks for a high-energy ride to your next destination. It’s the perfect way to experience the city’s pulse while racing against the clock!",
+       "icon": "car"
+      },
+      {
+       "title": "Second Area – The Riverside Local Life",
+       "text": "Step into a serene neighborhood featuring an alfresco food court, a picturesque temple, and a pier crossing the Chao Phraya River. Complete interactive challenges that let you engage with the locals and explore authentic Thai daily life.",
+       "icon": "boat"
+      },
+      {
+       "title": "Third Area – The Green Escape (Bang Krachao)",
+       "text": "Cross the river by boat and enter the peaceful “Green Lungs of Bangkok.” Cycle through lush greenery, spot exotic birds, and complete your final missions in this beautiful natural sanctuary.",
+       "icon": "bike"
+      },
+      {
+       "title": "Awards Ceremony",
+       "text": "Conclude the adventure with a lively award ceremony celebrating creativity, teamwork, and speed. The winning team takes home the glory and bragging rights!",
+       "icon": "award"
+      }
+     ],
+     "included": [
+      "All the equipment and activities used during the race",
+      "The budgets for each team to be used during the race",
+      "Drinks & refreshments during the race",
+      "One game master per team on-site to animate and engage participants",
+      "One validator per team on WhatsApp to validate the challenges submitted by participants",
+      "All transportation during the race (Tuk-Tuk, Bicycle, and Boat Ferry)"
+     ],
+     "why": "This scavenger hunt isn’t just about speed; it’s about unlocking and exploring three distinct areas of Bangkok, each offering unique cultural experiences and a chance to bond as a team. It’s a fun, immersive game that reveals the hidden gems of Bangkok. Perfect for groups seeking a short, dynamic, and affordable adventure, the Klong Toey Scavenger Hunt offers the ideal blend of fun, teamwork, and authentic cultural immersion. It’s designed to spark laughter, connection, and memorable moments for everyone involved.",
+     "length": "Approx. 2.5 hours"
+    }
+   }
+  },
+  "chinatown-scavenger-hunt": {
+   "versions": {
+    "Compact": {
+     "lead": "Short on time, big on fun: dive into Chinatown’s culture and cuisine with this quick, immersive team challenge!",
+     "about": "The Compact version of the Chinatown Scavenger Hunt is designed for teams with tight schedules and budgets who still want a meaningful and fun experience. This quick adventure focuses solely on Chinatown, offering an exciting race through its vibrant streets, markets, and food stalls. Teams will engage in fast-paced challenges that highlight the area's rich culture and culinary delights, all within a short time frame. Perfect for those staying nearby or looking for a brief but impactful team-building activity, this scavenger hunt offers a burst of fun, creativity, and cultural discovery.",
+     "stages": [
+      {
+       "title": "Team Briefing & Identity Creation",
+       "text": "Start in the heart of Chinatown with a quick team briefing where participants form teams, choose their identity, and receive their first missions.",
+       "icon": "search"
+      },
+      {
+       "title": "Chinatown Adventure",
+       "text": "Dive straight into the lively streets of Yaowarat! Teams will race through bustling markets, complete quick cultural challenges, and take on exciting food tasks that celebrate Chinatown’s culinary heritage.",
+       "icon": "lantern"
+      },
+      {
+       "title": "Awards Ceremony",
+       "text": "Wrap up the adventure with a fun awards ceremony in Chinatown, where the team that completes the most missions in the shortest time is crowned the winner.",
+       "icon": "award"
+      }
+     ],
+     "included": [
+      "25 years of gamification expertise and experience",
+      "Color bandanas for each participant and team",
+      "Budget for transportation within the race and for purchasing items during challenges",
+      "All the equipment and activities used during the race",
+      "The budgets for each team to be used during the race",
+      "Drinks & refreshments during the race",
+      "Professional game masters and facilitators to animate and keep the energy high (1 per team)",
+      "One validator per team on WhatsApp to validate the challenges submitted by participants",
+      "Raincoats provided in case of rain",
+      "Medals and trophies for the winning teams",
+      "All transportation during the race (Tuk-Tuk, Subway, etc.), including private boats and golf carts as needed",
+      "Venue bookings for all activities, including indoor and outdoor venues such as parks and temples, ensuring no hidden costs",
+      "A first aid kit with each game master for safety",
+      "Free photos and videos during the event, including a complimentary video teaser for lasting memories",
+      "Facilitators on-site with each team at all times to guide and animate the experience"
+     ],
+     "why": "The Compact version is ideal for teams who are short on time or have a smaller budget but still want a meaningful and fun team-building experience. It offers a quick yet immersive dive into Bangkok’s culture, cuisine, and teamwork.",
+     "length": "Approx. 1 hour"
+    },
+    "Intermediate": {
+     "lead": "Compete, discover, and savor the best of Chinatown in this dynamic team race through culture and cuisine!",
+     "about": "The Intermediate version of the Chinatown Scavenger Hunt is a fast-paced and thrilling team-building race designed for those who want to explore Bangkok’s culture and cuisine without spending too much time in traffic. Starting from Hua Lamphong Railway Station and ending in Chinatown, this adventure is perfect for teams staying nearby or those with limited time. Teams will tackle fun challenges that celebrate the city’s heritage and culinary delights, racing to complete tasks and unlock the next location. It's the perfect mix of competition and cultural exploration.",
+     "stages": [
+      {
+       "title": "Team Briefing & Identity Creation",
+       "text": "Kick off at Hua Lamphong MRT Station with a team briefing where teams create their identity and receive their first mission.",
+       "icon": "search"
+      },
+      {
+       "title": "First Stop – Hua Lamphong Railway Station",
+       "text": "Explore this historic landmark with its grand architecture and railway heritage. Teams will complete challenges that highlight the station’s history and significance, racing to unlock the next leg of the journey.",
+       "icon": "train"
+      },
+      {
+       "title": "Final Stop – Chinatown (Yaowarat Road)",
+       "text": "Move on to the bustling streets of Chinatown, where teams will complete the final set of challenges. Engage in food tasks, interact with local vendors, and experience the vibrant atmosphere of this culinary hotspot.",
+       "icon": "lantern"
+      },
+      {
+       "title": "Awards Ceremony",
+       "text": "Finish the race with a celebratory awards ceremony, where the fastest and most creative team is crowned the winner.",
+       "icon": "award"
+      }
+     ],
+     "included": [
+      "25 years of gamification expertise and experience",
+      "Color bandanas for each participant and team",
+      "Budget for transportation within the race and for purchasing items during challenges",
+      "All the equipment and activities used during the race",
+      "The budgets for each team to be used during the race",
+      "Drinks & refreshments during the race",
+      "Professional game masters and facilitators to animate and keep the energy high (1 per team)",
+      "One validator per team on WhatsApp to validate the challenges submitted by participants",
+      "Raincoats provided in case of rain",
+      "Medals and trophies for the winning teams",
+      "All transportation during the race (Tuk-Tuk, Subway, etc.), including private boats and golf carts as needed",
+      "Venue bookings for all activities, including indoor and outdoor venues such as parks and temples, ensuring no hidden costs",
+      "A first aid kit with each game master for safety",
+      "Free photos and videos during the event, including a complimentary video teaser for lasting memories",
+      "Facilitators on-site with each team at all times to guide and animate the experience"
+     ],
+     "why": "The Intermediate version is ideal for teams with limited time or those staying close to Chinatown, offering a rich cultural and culinary experience without the need for extensive travel. It's a perfect blend of competition, teamwork, and cultural immersion.",
+     "length": "Approx. 1.5–2 hours"
+    },
+    "Complete": {
+     "lead": "Race through Bangkok’s culture, history, and cuisine in an unforgettable team adventure that blends challenge, discovery, and delicious fun!",
+     "about": "The Complete version of the Chinatown Scavenger Hunt is a thrilling team-building race through the heart of Bangkok’s heritage, combining culture, history, and cuisine into one unforgettable experience. Starting from Hua Lamphong MRT Station, teams will navigate through historic landmarks, majestic temples, and vibrant street markets, completing creative challenges that test teamwork, communication, and problem-solving skills. This adventure immerses participants in authentic local experiences, from cultural rituals to culinary missions, all while racing to unlock the next destination. It’s the perfect mix of energy, culture, and fun, ideal for groups of all sizes who want to experience Bangkok like never before.",
+     "stages": [
+      {
+       "title": "Team Briefing & Identity Creation",
+       "text": "Kick off with an energizing briefing session where participants form teams, create their identity, and receive mission packs and instructions.",
+       "icon": "search"
+      },
+      {
+       "title": "First Stop – Hua Lamphong Railway Station",
+       "text": "Start your journey at one of Bangkok’s most iconic landmarks! Teams will explore the historic Hua Lamphong Station, uncover its fascinating railway heritage, and complete unique team challenges tied to the city’s transportation history.",
+       "icon": "train"
+      },
+      {
+       "title": "Second Stop – Mongkon Kamalawat Temple (Wat Leng Noei Yi)",
+       "text": "Immerse yourself in Thai-Chinese culture as teams visit this magnificent temple, known for its intricate architecture and spiritual atmosphere. Complete engaging cultural tasks that test observation, teamwork, and creativity.",
+       "icon": "temple"
+      },
+      {
+       "title": "Final Stop – Chinatown (Yaowarat Road)",
+       "text": "Conclude the adventure in Bangkok’s bustling Chinatown! From street food stalls to colorful alleyways, teams will dive into exciting food challenges, interacting with vendors and sampling authentic Thai-Chinese delicacies as they race to the finish line.",
+       "icon": "lantern"
+      },
+      {
+       "title": "Tuk-Tuk Transfers Between Stops",
+       "text": "Enjoy thrilling tuk-tuk rides connecting each challenge zone, adding a fast-paced and authentic Bangkok touch to the experience.",
+       "icon": "car"
+      },
+      {
+       "title": "Awards Ceremony",
+       "text": "Finish the day with a lively award ceremony where the winning team is crowned champion based on creativity, teamwork, and mission completion speed.",
+       "icon": "award"
+      }
+     ],
+     "included": [
+      "25 years of gamification expertise and experience",
+      "Color bandanas for each participant and team",
+      "Budget for transportation within the race and for purchasing items during challenges",
+      "All the equipment and activities used during the race",
+      "The budgets for each team to be used during the race",
+      "Drinks & refreshments during the race",
+      "Professional game masters and facilitators to animate and keep the energy high (1 per team)",
+      "One validator per team on WhatsApp to validate the challenges submitted by participants",
+      "Raincoats provided in case of rain",
+      "Medals and trophies for the winning teams",
+      "All transportation during the race (Tuk-Tuk, Subway, etc.), including private boats and golf carts as needed",
+      "Venue bookings for all activities, including indoor and outdoor venues such as parks and temples, ensuring no hidden costs",
+      "A first aid kit with each game master for safety",
+      "Free photos and videos during the event, including a complimentary video teaser for lasting memories",
+      "Facilitators on-site with each team at all times to guide and animate the experience"
+     ],
+     "why": "The Chinatown Scavenger Hunt is more than a race—it’s a deep dive into Bangkok’s culture, cuisine, and community. Perfect for corporate groups or private teams, it’s designed to spark laughter, cultural appreciation, and unforgettable connections in one of the city’s most vibrant districts.",
+     "length": "Approx. 2–2.5 hours"
+    }
+   }
+  },
+  "ancient-city-scavenger-hunt": {
+   "versions": {
+    "+ Cooking class": {
+     "lead": "Explore Thai heritage and team building with a scavenger hunt and cooking class.",
+     "about": "Embark on a thrilling scavenger hunt at Muang Boran (Ancient City), the world's largest outdoor museum. Discover Thailand’s rich history as you solve riddles, complete challenges, and engage with locals. Teamwork and observation will guide you through royal palaces, sacred temples, and more!",
+     "stages": [
+      {
+       "title": "Team Briefing & Golf Cart Allocation",
+       "text": "Begin at the main entrance where teams board their golf carts, ready for the adventure ahead.",
+       "icon": "search"
+      },
+      {
+       "title": "The Herbal Welcome",
+       "text": "Taste and identify traditional Thai herbal drinks, a flavorful start to your journey.",
+       "icon": "cup"
+      },
+      {
+       "title": "The Golden Temple Quest",
+       "text": "Solve riddles at the replica of Wat Phra Kaew: place a coin on the Buddha’s footprint, find your Zodiac Pagoda, and solve the mystery of the smallest bell.",
+       "icon": "temple"
+      },
+      {
+       "title": "The Royal Mystery",
+       "text": "Explore Sanphet Prasat Palace and uncover hidden stories: discover who chaired the palace, uncover their gift, and locate the painting of Narayana defeating Nontuk.",
+       "icon": "sparkle"
+      },
+      {
+       "title": "The Sacred Climb",
+       "text": "A mindful ascent to a sacred mark: count the steps to reach the Footprint of the Lord Buddha.",
+       "icon": "pin"
+      },
+      {
+       "title": "The Art of Thai Flirting",
+       "text": "Discover ancient flirtations in the Flirting Pavilion: spot traditional flirting gestures, learn historic nicknames, and pose for a playful team photo imitating the style.",
+       "icon": "heart"
+      },
+      {
+       "title": "The Ghostly Encounter",
+       "text": "Encounter spirits in a spectral hall, the Thai Ghost Museum: take a rooftop photo of Sala Ramayana, and identify Thailand’s tallest ghost and the ghost with hanging internal organs.",
+       "icon": "eye"
+      },
+      {
+       "title": "Naga & the Goddess",
+       "text": "Interpret symbols in a peaceful corner: count the heads of the Naga and describe what the mythical serpent is doing.",
+       "icon": "eye"
+      },
+      {
+       "title": "The Royal Finale",
+       "text": "End by the water, where royal vessels once glided: count the boats of the Royal Water-Course Procession and identify the name of the first one.",
+       "icon": "boat"
+      },
+      {
+       "title": "Side Bonus Missions",
+       "text": "Complete extra tasks for bonus points, such as taking photos with the mascot, making merit, or spotting a baby elephant.",
+       "icon": "sparkle"
+      },
+      {
+       "title": "Add-on: Thai Cooking Class",
+       "text": "After the hunt, enjoy a hands-on Thai Cooking Class and savor your culinary creations together.",
+       "icon": "utensils"
+      }
+     ]
+    },
+    "+ Seaside lunch": {
+     "about": "The Ancient City Scavenger Hunt offers a unique opportunity to discover Thailand’s most iconic landmarks all in one place, on a smaller scale. This adventure is perfect for those looking to spend a full afternoon immersed in culture, exploring beautifully crafted temples, palaces, and pavilions while completing fun team challenges. Using 6-seater golf carts, teams will navigate from one station to another, discovering hidden gems and learning about Thai history and culture along the way. This is a slower-paced, scenic adventure ideal for those wanting to immerse themselves deeply in Thai culture, enjoy a leisurely exploration, and experience the beauty of The Ancient City.\n\nThe Ancient City hunt, then a meal with a view of the sea."
+    },
+    "+ Lunch & handcraft": {
+     "about": "The Ancient City Scavenger Hunt offers a unique opportunity to discover Thailand’s most iconic landmarks all in one place, on a smaller scale. This adventure is perfect for those looking to spend a full afternoon immersed in culture, exploring beautifully crafted temples, palaces, and pavilions while completing fun team challenges. Using 6-seater golf carts, teams will navigate from one station to another, discovering hidden gems and learning about Thai history and culture along the way. This is a slower-paced, scenic adventure ideal for those wanting to immerse themselves deeply in Thai culture, enjoy a leisurely exploration, and experience the beauty of The Ancient City.\n\nThe Ancient City hunt, a meal with a view of the sea, then a relaxed handcraft workshop: canvas bag painting, necklace and bracelet making, or plant pot painting."
+    }
+   },
+   "lead": "Explore Thailand’s wonders in miniature with our immersive scavenger hunt through The Ancient City!",
+   "about": "The Ancient City Scavenger Hunt offers a unique opportunity to discover Thailand’s most iconic landmarks all in one place, on a smaller scale. This adventure is perfect for those looking to spend a full afternoon immersed in culture, exploring beautifully crafted temples, palaces, and pavilions while completing fun team challenges. Using 6-seater golf carts, teams will navigate from one station to another, discovering hidden gems and learning about Thai history and culture along the way. This is a slower-paced, scenic adventure ideal for those wanting to immerse themselves deeply in Thai culture, enjoy a leisurely exploration, and experience the beauty of The Ancient City.",
+   "stages": [
+    {
+     "title": "Team Briefing & Golf Cart Allocation",
+     "text": "Begin at the main entrance where teams board their golf carts, ready for the adventure ahead.",
+     "icon": "search"
+    },
+    {
+     "title": "Thai Herbal Drink Station",
+     "text": "Taste and identify various traditional herbal drinks, a flavorful start to your journey.",
+     "icon": "cup"
+    },
+    {
+     "title": "The Golden Temple (Wat Phra Kaew)",
+     "text": "Place a coin on the Buddha’s footprint, find your Zodiac Pagoda, and solve the mystery of the smallest bell.",
+     "icon": "temple"
+    },
+    {
+     "title": "Sanphet Prasat Palace",
+     "text": "Discover who chaired the palace, uncover their gift, and locate the painting of Narayana defeating Nontuk.",
+     "icon": "sparkle"
+    },
+    {
+     "title": "Footprint of the Lord Buddha",
+     "text": "Count the steps to reach the sacred footprint in this challenging task.",
+     "icon": "pin"
+    },
+    {
+     "title": "Thai Flirting Style Pavilion",
+     "text": "Spot traditional flirting gestures, learn historic nicknames, and pose for a playful team photo imitating the style.",
+     "icon": "heart"
+    },
+    {
+     "title": "Thai Ghost Museum",
+     "text": "Take a rooftop photo of Sala Ramayana, and identify Thailand’s tallest ghost and the ghost with hanging internal organs.",
+     "icon": "eye"
+    },
+    {
+     "title": "Naga Spotting Area",
+     "text": "Count the heads of the Naga and describe what the mythical serpent is doing.",
+     "icon": "eye"
+    },
+    {
+     "title": "The Royal Water-Course Procession",
+     "text": "Count the royal boats and identify the name of the first one.",
+     "icon": "boat"
+    },
+    {
+     "title": "Side Bonus Missions",
+     "text": "Complete extra tasks for bonus points, such as taking photos with the mascot, making merit, or spotting a baby elephant.",
+     "icon": "sparkle"
+    }
+   ],
+   "included": [
+    "Entrance to The Ancient City",
+    "Golf carts for each team (6-seater)",
+    "All equipment and activities used during the event",
+    "Water bottles and refreshing towels for all participants",
+    "Professional facilitators on-site with each team to guide, animate, and ensure an engaging experience",
+    "25 years of gamification expertise and experience",
+    "Color bandanas for each participant and team",
+    "Medals and trophies for the winning teams",
+    "Raincoats provided in case of rain",
+    "Budget for transportation and in-game purchases during the event",
+    "A first aid kit with each game master for safety",
+    "Free photos and videos taken during the event, including a complimentary highlight video teaser"
+   ],
+   "why": "The Ancient City Scavenger Hunt is perfect for those who want to spend a relaxing and enriching afternoon exploring Thailand’s history and culture. It offers a unique blend of education, fun, and teamwork in a stunning setting, perfect for teams seeking a more leisurely, yet engaging, experience.",
+   "who": "",
+   "schedule": [],
+   "length": "Approx. 2 hours (+ travel time)"
+  },
+  "blossom-street-art": {
+   "lead": "Discover Bangkok through flowers, culture, and hidden treasures in a vibrant team adventure filled with creativity, exploration, and authentic local experiences!",
+   "about": "The Blossom & Street Art Adventure is an exciting cultural team-building experience that blends a flower market adventure, a hands-on floral workshop, and an interactive scavenger hunt across Bangkok's most iconic neighborhoods. Beginning at the peaceful Saranrom Park, teams will create their identity before embarking on a journey through the famous Flower Market, where they'll complete a lively Flower Hunt and craft their own traditional flower bracelets. The adventure continues with an authentic public tuk-tuk ride to the historic Songwat district and vibrant Chinatown, where teams solve creative challenges, uncover hidden gems, and experience Bangkok's rich heritage together. Designed to encourage teamwork, communication, creativity, and problem-solving, this experience offers the perfect balance of culture, fun, and friendly competition.",
+   "stages": [
+    {
+     "title": "Team Briefing at Saranrom Park",
+     "text": "Start the adventure by forming teams, creating a team name and cheer, selecting a team leader, and receiving your mission pack before the race begins.",
+     "icon": "leaf"
+    },
+    {
+     "title": "Flower Hunt at Pak Khlong Talat",
+     "text": "Explore Bangkok's world-famous Flower Market as teams complete fun flower-themed missions while discovering colorful local stalls and unique floral varieties.",
+     "icon": "flower"
+    },
+    {
+     "title": "Flower Bracelet Workshop",
+     "text": "Get hands-on with a traditional floral craft by creating your own beautiful flower bracelet under the guidance of local experts.",
+     "icon": "flower"
+    },
+    {
+     "title": "Authentic Public Tuk-Tuk Ride",
+     "text": "Experience Bangkok like a local with a public tuk-tuk ride from the Flower Market to the historic Songwat neighborhood.",
+     "icon": "car"
+    },
+    {
+     "title": "Songwat Street Scavenger Hunt",
+     "text": "Navigate one of Bangkok's trendiest historic districts, uncover hidden stories, interact with local businesses, and complete engaging team challenges.",
+     "icon": "lantern"
+    },
+    {
+     "title": "Chinatown Scavenger Hunt",
+     "text": "Race through Bangkok's famous Chinatown, solving puzzles, completing cultural missions, and discovering its vibrant streets, markets, and local traditions.",
+     "icon": "utensils"
+    },
+    {
+     "title": "Awards Ceremony",
+     "text": "Celebrate the winning team with medals, trophies, group photos, and unforgettable memories.",
+     "icon": "award"
+    }
+   ],
+   "included": [
+    "25 years of gamification expertise and experience",
+    "Professional game masters and facilitators (1 per team)",
+    "One validator per team via WhatsApp to validate challenge submissions",
+    "Color bandanas for each participant and team",
+    "Mission materials and all equipment required for the activities",
+    "Flower Hunt activity",
+    "Flower Bracelet Workshop with all materials included",
+    "Budget for activities and challenge purchases during the race",
+    "Public tuk-tuk transportation during the program",
+    "Drinks and refreshments during the activity",
+    "Raincoats provided in case of rain",
+    "Medals and trophies for the winning teams",
+    "Venue coordination for all activity locations",
+    "First aid kit carried by each game master",
+    "Complimentary event photos and videos, including a highlight teaser video",
+    "On-site facilitators accompanying each team throughout the experience"
+   ],
+   "why": "The Blossom & Street Art Adventure offers much more than a traditional city tour. It combines cultural discovery, creative workshops, authentic local transportation, and exciting team challenges into one engaging experience. Perfect for corporate groups, this program encourages collaboration while allowing participants to experience Bangkok from a unique and memorable perspective.",
+   "who": "",
+   "schedule": [],
+   "length": "Approx. 3 hours"
+  },
+  "detective-dash": {
+   "lead": "A thrilling detective game across Bangkok – solve the mystery, uncover hidden clues, and bring back the legendary smile of the Thai people!",
+   "about": "Detective Dash is a story-driven, high-stakes detective adventure that transforms Bangkok into an open-world puzzle game. It was designed by an expert in gamification. Every element, from the storyline and locations to the tools and actors, has been meticulously designed to pull participants deep into a world of mystery and intrigue. The mission: “Who stole the legendary smile of the Thai people?” Teams take on the role of detectives racing across Bangkok to uncover clues, solve riddles, and track down the thief. Combining the thrill of a city adventure with the cerebral challenge of an escape room, Detective Dash offers a seamless fusion of exploration, teamwork, and critical thinking.",
+   "stages": [
+    {
+     "title": "Team Briefing & Story Introduction",
+     "text": "Kick off with an immersive briefing that sets the stage for the mystery. Teams receive detective kits, tools, and their first clue to begin their investigation.",
+     "icon": "search"
+    },
+    {
+     "title": "Clue Hunting Across the City",
+     "text": "Explore multiple real-life Bangkok locations—temples, alleys, and landmarks—each hiding crucial pieces of the puzzle.",
+     "icon": "search"
+    },
+    {
+     "title": "Interactive Challenges & Hidden Codes",
+     "text": "Use detective tools such as UV lights, coded letters, magnifying glasses, and red filters to decode messages and uncover hidden secrets.",
+     "icon": "puzzle"
+    },
+    {
+     "title": "Live Actors & Storyline Immersion",
+     "text": "Meet local actors playing key roles in the mystery. Each encounter reveals new twists and challenges that bring the story to life.",
+     "icon": "mask"
+    },
+    {
+     "title": "Real-Life City Puzzle Room",
+     "text": "Solve interconnected puzzles across multiple sites. Communicate, analyze, and strategize to unlock the truth in a game that mirrors an outdoor escape room.",
+     "icon": "map"
+    },
+    {
+     "title": "The Reveal & Award Ceremony",
+     "text": "Unravel the mystery and discover who stole the legendary smile of the Thai people. Celebrate the most skilled detectives with medals and trophies.",
+     "icon": "award"
+    }
+   ],
+   "included": [
+    "25 years of gamification expertise and experience",
+    "Color bandanas for each participant and team",
+    "Budget for transportation within the race and for purchasing items during challenges",
+    "All the detective equipment and materials used during the game (UV lights, magnifiers, red filters, coded clues, etc.)",
+    "Professional game masters and facilitators to guide and animate the experience (1 per team)",
+    "One validator per team on WhatsApp to validate the clues and answers submitted by participants",
+    "Raincoats provided in case of rain",
+    "Medals and trophies for the winning detectives",
+    "All transportation during the investigation (Tuk-Tuk, Subway, or Boat as needed)",
+    "Venue bookings for all clue locations and actor interactions, ensuring full immersion and no hidden costs",
+    "A first aid kit with each game master for safety",
+    "Free photos and videos during the event, including a complimentary video teaser for lasting memories"
+   ],
+   "why": "Detective Dash is the ultimate choice for teams seeking an intellectually stimulating, story-driven adventure. Unlike a traditional scavenger hunt, this experience focuses on investigation, strategy, and creativity. It’s perfect for corporate groups, puzzle enthusiasts, and thrill-seekers who crave an unforgettable challenge.",
+   "who": "",
+   "schedule": [],
+   "length": "Approx. 3–4 hours"
+  },
+  "gps-hunt": {
+   "lead": "Explore, compete, and connect through an interactive GPS-based team challenge filled with local missions, strategy, and discovery.",
+   "about": "The GPS Hunt is an interactive, app-based team-building activity where participants use a GPS-based application to complete missions, solve challenges, and explore selected locations as a team. Teams will be guided by the app and supported by professional game masters throughout the activity. The experience can include budget challenges, where participants use a team budget to buy local food, purchase small local items, interact with shops, and complete fun cultural or teamwork-based missions. This activity is designed to be immersive, dynamic, and highly engaging, combining teamwork, strategy, communication, creativity, and local discovery in one experience. Each team will be provided with one phone to use during the activity for receiving missions, taking photos/videos, and submitting completed challenges through the application.",
+   "stages": [
+    {
+     "title": "App-Based GPS Challenge",
+     "text": "Teams will use a GPS-based application to navigate between checkpoints, receive missions, and submit their completed challenges.",
+     "icon": "mobile"
+    },
+    {
+     "title": "Interactive Team Missions",
+     "text": "Participants will complete creative, cultural, photo, video, and problem-solving missions designed to encourage teamwork and collaboration.",
+     "icon": "compass"
+    },
+    {
+     "title": "Dedicated Game Masters",
+     "text": "Professional game masters will support the teams during the activity, assist with coordination, and keep the energy high.",
+     "icon": "users"
+    },
+    {
+     "title": "Budget Challenges Included",
+     "text": "Each team will receive a budget to complete selected missions, such as buying local food, purchasing small items, or interacting with local shops.",
+     "icon": "coins"
+    },
+    {
+     "title": "Local Food & Cultural Interaction",
+     "text": "The activity can include missions involving local food tasting, local market interaction, and simple cultural discovery tasks.",
+     "icon": "utensils"
+    },
+    {
+     "title": "Team Competition & Awards",
+     "text": "Teams compete to complete the most missions, earn points, and win the final challenge. The experience ends with a short winner announcement.",
+     "icon": "award"
+    }
+   ],
+   "included": [
+    "App-based GPS scavenger hunt setup",
+    "1 phone provided per team/group",
+    "Professional game masters to support and animate the activity",
+    "Team budget for selected challenge tasks",
+    "Budget for buying local food, local items, or completing shop-based missions",
+    "Team briefing and activity explanation",
+    "Challenge validation and score tracking",
+    "Team identity materials",
+    "Coordination and operational support during the activity",
+    "Medals and/or trophies for the winning team",
+    "First aid kit for safety",
+    "Photos and videos during the event",
+    "Complimentary video teaser after the event"
+   ],
+   "why": "This activity is ideal for corporate groups looking for a modern, interactive, and flexible team-building experience. The GPS-based format allows teams to explore the area independently while still being guided and supported by the event team. The addition of budget challenges makes the activity more realistic, fun, and culturally engaging. It is a great choice for groups who want an active, competitive, and memorable experience that combines technology, teamwork, and local discovery.",
+   "who": "",
+   "schedule": [],
+   "length": "Approx. 2.5–3 hours"
+  },
+  "classic-escape-room": {
+   "lead": "",
+   "about": "A thrilling and interactive team-building experience where participants work together to solve puzzles, uncover clues, and complete missions within a themed escape room environment. This activity encourages collaboration, communication, problem-solving, and creative thinking under time pressure.",
+   "stages": [
+    {
+     "title": "Immersive Escape Room Challenges",
+     "text": "",
+     "icon": "lock"
+    },
+    {
+     "title": "Team-Based Problem Solving",
+     "text": "",
+     "icon": "puzzle"
+    },
+    {
+     "title": "Time-Limited Missions & Competition",
+     "text": "",
+     "icon": "clock"
+    },
+    {
+     "title": "Professional Facilitator & Event Coordination",
+     "text": "",
+     "icon": "mic"
+    },
+    {
+     "title": "Enhances Teamwork and Communication",
+     "text": "",
+     "icon": "users"
+    },
+    {
+     "title": "Fun and Engaging Group Experience",
+     "text": "",
+     "icon": "award"
+    }
+   ],
+   "included": [
+    "Escape room experience",
+    "Professional facilitator and event coordination",
+    "Team briefing and game instructions",
+    "Challenge materials and game setup",
+    "Scoring and debrief session",
+    "Flexible setup for small and large groups"
+   ],
+   "why": "Escape rooms provide an exciting way for teams to strengthen communication, collaboration, and critical-thinking skills while having fun. The shared challenge creates memorable experiences and promotes stronger workplace relationships.",
+   "who": "Ideal for corporate team building, leadership development, employee engagement programs, and groups looking for a unique and challenging experience.",
+   "schedule": [],
+   "length": "Approx. 1 hour"
+  },
+  "table-escape-room": {
+   "lead": "Break down silos, unlock your team’s complementary strengths, and race against the clock to release the Spirit of Teamwork right at your conference table!",
+   "about": "The Spirit of Teamwork is our premium bespoke table escape room experience, bringing the adrenaline, suspense, and problem-solving excitement of an escape game directly into the comfort of your conference room. Developed in collaboration with gamification specialists with over two decades of design expertise, this experience turns your meeting tables into high-stakes collaborative command centers. The storyline revolves around a powerful metaphor: the \"Spirit of Teamwork\" has been trapped by communication barriers and workplace silos, and only authentic collaboration can set it free. Sitting in teams of 10 per table, every participant receives an executive business role complete with confidential files, exclusive tools, or locked resources. No single individual can solve the game alone; success demands continuous communication, active listening, and sharing information across the table. Packed with surprising twists, clever tricks, hidden compartments, tropical fruit-related challenges, and unexpected discoveries, teams must harness their complementary strengths to decipher every clue, unlock the final safe, and liberate the Spirit of Teamwork before rival tables beat them to it!",
+   "stages": [
+    {
+     "title": "Team Briefing & Executive Role Assignment",
+     "text": "The experience begins with a high-energy briefing where participants gather at their tables in teams of 10. Each member assumes a distinct corporate persona (such as CEO, HR, Operations, Finance, IT, and Quality) holding exclusive tools, locked components, or unique fragments of information. From the opening minute, teams realize that hoarding information leads to a dead end—collaboration and cross-functional sharing are essential to progress.",
+     "icon": "search"
+    },
+    {
+     "title": "Tropical Fruit & Sensory Challenges",
+     "text": "Teams dive into parallel investigations featuring exotic tropical fruit discoveries and multi-sensory challenges. Blending keen observation, deduction, and sensory hints, players must crack curious puzzles that reveal their first crucial code combinations.",
+     "icon": "leaf"
+    },
+    {
+     "title": "Unlocking Hidden Compartments & Escape Room Tools",
+     "text": "Using genuine escape room gear and investigative equipment, teams work together to open mechanical puzzle boxes, book safes, and encrypted pouches. Every solved riddle yields unexpected gadgets, optical tools, and hidden clues designed to test collective critical thinking and lateral problem-solving.",
+     "icon": "puzzle"
+    },
+    {
+     "title": "Twists, Tricks & Unexpected Suspense",
+     "text": "Just when teams think they have figured out the pattern, the game introduces surprising twists, deceptive dead ends, and secret messages that challenge their assumptions. Overcoming these mind-bending tricks requires teams to lean into collective trust, voice diverse perspectives, and pivot their strategy dynamically under time pressure.",
+     "icon": "zap"
+    },
+    {
+     "title": "Custom Company Digital Challenge",
+     "text": "Teams unlock an interactive digital mission tailored to your organization. This challenge seamlessly weaves your company’s core values, mission, history, and culture into the game narrative, reinforcing shared corporate identity while rewarding players with a vital piece of the final sequence.",
+     "icon": "mobile"
+    },
+    {
+     "title": "Cracking the Master Safe & Freeing the Spirit of Teamwork",
+     "text": "The excitement peaks as all 8 discovered digits, tropical fruit links, and decoded clues converge. Combining their complementary insights, the team deciphers the final code to crack open the heavy master safe hidden beneath their table, triumphantly releasing the Spirit of Teamwork to win the race!",
+     "icon": "lock"
+    },
+    {
+     "title": "Debriefing & Awards Ceremony",
+     "text": "The event concludes with a high-impact, guided debrief highlighting how communication, breaking silos, and leveraging complementary roles led to victory, followed by a celebratory awards ceremony presenting trophies and medals to the winning team.",
+     "icon": "award"
+    }
+   ],
+   "included": [
+    "Over 20 years of gamification, game mechanics design, and team-building instructional expertise",
+    "Complete tabletop escape room setup delivered and operated directly inside your chosen meeting or conference room",
+    "10 complete individual executive role portfolios and personalized resource kits per table",
+    "Customization of digital and physical game challenges around your company’s values, history, and corporate culture",
+    "All custom mechanical puzzle boxes, lockable compartments, and hidden mechanism units",
+    "Complete set of escape room investigative tools, decoders, optical instruments, and specialized revealing equipment",
+    "Full multi-sensory challenge kit, including tropical fruit elements and curated sensory props",
+    "High-grade coded security pouches, physical keys, and combination padlocks for all game stages",
+    "Real lockable Book Safes containing protected mission materials",
+    "High-security digital electronic master safes installed beneath each team's table",
+    "Interactive digital challenge platform integration and dynamic QR mission cards",
+    "Comprehensive audio-visual setup, including countdown timer displays, themed soundtrack, and multimedia briefing assets",
+    "Energetic lead facilitator and master of ceremonies to drive the story, suspense, and engagement",
+    "Dedicated table Game Masters to support teams, ensure fair play, and provide hints when requested",
+    "Structured leadership debrief connecting game mechanics to workplace agility, communication, and silo-breaking",
+    "Live score tracking, final ranking, and time adjudication",
+    "Executive trophy and custom medals for the winning team",
+    "Complete on-site event logistics: setup, props inspection, pre-game reset, and swift teardown",
+    "Dedicated event coordinator ensuring seamless operational execution from start to finish"
+   ],
+   "why": "This activity is the ideal solution for corporate groups seeking a weatherproof, high-comfort indoor experience that delivers profound lessons in leadership, communication, and genuine team spirit without ever stepping outside the meeting room.",
+   "who": "",
+   "schedule": [
+    {
+     "time": "00:00 – 00:05 (5 mins)",
+     "item": "Welcome, Icebreaker & Concept Briefing"
+    },
+    {
+     "time": "00:05 – 00:15 (10 mins)",
+     "item": "Team Setup & Executive Role Assignment"
+    },
+    {
+     "time": "00:15 – 01:15 (60 mins)",
+     "item": "The Escape Game: Team Challenges, Clue Solving & Safe Cracking"
+    },
+    {
+     "time": "01:15 – 01:25 (10 mins)",
+     "item": "Guided Debriefing (Communication, Problem Solving & Teamwork)"
+    },
+    {
+     "time": "01:25 – 01:30 (5 mins)",
+     "item": "Winner Announcement, Ceremony, Group Photo & Wrap-Up"
+    }
+   ],
+   "length": "Approx. 1.5 hours"
+  }
+ },
+ "report": [
+  "ultimate-trail: price line removed: \"Price: 2,750 THB/pax + 7% VAT (for 4 teams, based on 40 pax)\"",
+  "ultimate-trail: template length \"Length of the activity: Approx. 4 hours\" → \"Approx. 4 hours\" (not shown in the text)",
+  "ultimate-trail: 10 emojis → line icons",
+  "ultimate-trail: name: \"our best-of experience from Amazing Adventure Bangkok\" → \"our best-of experience from Bangkok Treasure Hunts\"",
+  "ultimate-trail: claim cut: \"Backed by 25 years of gamification expertise, it is an adventure no other “Amazing Race” can match.\" → \"It is backed by 25 years of gamification expertise.\"",
+  "ultimate-trail: closing paragraph after the highlights → \"Why teams choose it\"",
+  "hybrid-ultimate-trail: price line removed: \"2,950 THB/Pax + 7% VAT (based on 21 pax, divided into 2 teams)\"",
+  "hybrid-ultimate-trail: template length \"⏰ Activity Length: Approximately 4H\" → \"Approx. 4 hours\" (not shown in the text)",
+  "hybrid-ultimate-trail: 9 emojis → line icons",
+  "hybrid-ultimate-trail: name: \"makes the Ultimate Trail a complete Bangkok journey\" → \"makes the Hybrid Ultimate Trail a complete Bangkok journey\"",
+  "hybrid-ultimate-trail: closing paragraph after the highlights → \"Why teams choose it\"",
+  "gastro-trail: price line removed: \"2,300 THB/pax + 7% VAT (pricing based on 50 pax, divided into 5 teams)\"",
+  "gastro-trail: template length \"⏰ Activity Length: Approximately 4H\" → \"Approx. 4 hours\" (not shown in the text)",
+  "gastro-trail: 8 emojis → line icons",
+  "gastro-trail: name: \"The Amazing Adventure: Gastro Trail\" → \"The Gastro Trail\"",
+  "cultural-trail: price line removed: \"2,300 THB/pax + 7% VAT (pricing based on 50 pax, divided into 5 teams)\"",
+  "cultural-trail: template length \"⏰ Activity Length: Approximately 3H30\" → \"Approx. 3.5 hours\" (not shown in the text)",
+  "cultural-trail: 6 emojis → line icons",
+  "cultural-trail: name: \"The Amazing Adventure: Cultural Trail\" → \"The Cultural Trail\"",
+  "sport-trail: price line removed: \"2,300 THB/pax + 7% VAT (pricing based on 50 pax, divided into 5 teams)\"",
+  "sport-trail: template length \"⏰ Activity Length: Approximately 4H\" → \"Approx. 4 hours\" (not shown in the text)",
+  "sport-trail: 7 emojis → line icons",
+  "sport-trail: name: \"The Amazing Adventure: Sports Trail\" → \"The Sport Trail\"",
+  "sport-trail: name: \"The Sports Trail\" → \"The Sport Trail\"",
+  "night-trail: price line removed: \"3,500 THB/Pax + 7% VAT (Pricing based on 30 pax divided into 3 teams)\"",
+  "night-trail: template length \"Approx: 4 hours\" → \"Approx. 4 hours\" (not shown in the text)",
+  "night-trail: 9 emojis → line icons",
+  "night-trail: name: \"The Amazing Adventure: Night Trail\" → \"The Night Trail\"",
+  "night-food-tuk-tuk: price line removed: \"Rates: ..... THB/PAX + 7% VAT (Based on ....  pax, divided into .....  teams)\"",
+  "night-food-tuk-tuk: template length \"Approximate Duration: About 3 hours\" → \"Approx. 3 hours\" (not shown in the text)",
+  "night-food-tuk-tuk: name: \"The Tuk-Tuk Night Food Adventure\" → \"The Night Food Tuk Tuk\"",
+  "night-food-tuk-tuk: typo: \"after seminar adventure\" → \"after-seminar adventure\"",
+  "night-food-tuk-tuk: typo: \"time saving\" → \"time-saving\"",
+  "chao-phraya-boat-race: price line removed: \"2,750 THB/Pax + 7% VAT (based on 30 pax, divided into 4 teams)\"",
+  "chao-phraya-boat-race: template length \"⏰ Activity Length: Approximately 3 hours\" → \"Approx. 3 hours\" (not shown in the text)",
+  "chao-phraya-boat-race: typo: \"Pak Khlong Talad\" → \"Pak Khlong Talat\"",
+  "chao-phraya-boat-race: 6 emojis → line icons",
+  "chao-phraya-boat-race: name: \"The Bangkok River Race is the ultimate Amazing Race\" → \"The Chao Phraya Boat Race is the ultimate Amazing Race\"",
+  "canal-boat-race: price line removed: \"3,000 THB/Pax + 7% VAT (based on 20 pax, divided into 3 teams)\"",
+  "canal-boat-race: template length \"⏰ Activity Length: Approximately 4H\" → \"Approx. 4 hours\" (not shown in the text)",
+  "canal-boat-race: typo: \"Krachom Tong\" → \"Krachom Thong\"",
+  "canal-boat-race: 8 emojis → line icons",
+  "canal-boat-race: name: \"The Bangkok Canal Boat Race takes\" → \"The Canal Boat Race takes\"",
+  "canal-boat-race: name: \"The Bangkok Canal Boat Race is perfect\" → \"The Canal Boat Race is perfect\"",
+  "klong-toey-scavenger-hunt|Compact: price line removed: \"890 THB/Pax + 7% VAT (based on 50 pax, divided into 5 teams)\"",
+  "klong-toey-scavenger-hunt|Compact: template length \"⏰ Activity Length: Approximately 1 hour\" → \"Approx. 1 hour\" (not shown in the text)",
+  "klong-toey-scavenger-hunt|Compact: typo: \"celebrating the team's creativity\" → \"celebrating the teams’ creativity\"",
+  "klong-toey-scavenger-hunt|Compact: 3 emojis → line icons",
+  "klong-toey-scavenger-hunt|Compact: name: \"The Compact Edition of our Bangkok Scavenger Hunt\" → \"The Compact version of our Klong Toey Scavenger Hunt\"",
+  "klong-toey-scavenger-hunt|Intermediate: price line removed: \"1,190 THB/Pax + 7% VAT (based on 50 pax, divided into 5 teams)\"",
+  "klong-toey-scavenger-hunt|Intermediate: template length \"⏰ Activity Length: Approximately 1H30/2H\" → \"Approx. 1.5–2 hours\" (not shown in the text)",
+  "klong-toey-scavenger-hunt|Intermediate: 5 emojis → line icons",
+  "klong-toey-scavenger-hunt|Intermediate: name: \"Our Bangkok Scavenger Hunt is the perfect experience\" → \"The Klong Toey Scavenger Hunt is the perfect experience\"",
+  "klong-toey-scavenger-hunt|Intermediate: name: \"the Bangkok Scavenger Hunt offers\" → \"the Klong Toey Scavenger Hunt offers\"",
+  "klong-toey-scavenger-hunt|Complete: price line removed: \"1,300 THB/Pax + 7% VAT (based on 50 pax, divided into 5 teams)\"",
+  "klong-toey-scavenger-hunt|Complete: template length \"⏰ Activity Length: Approximately 2h30m\" → \"Approx. 2.5 hours\" (not shown in the text)",
+  "klong-toey-scavenger-hunt|Complete: typo: \"Chaopraya\" → \"Chao Phraya\"",
+  "klong-toey-scavenger-hunt|Complete: 6 emojis → line icons",
+  "klong-toey-scavenger-hunt|Complete: name: \"Our Bangkok Scavenger Hunt is the perfect experience\" → \"The Klong Toey Scavenger Hunt is the perfect experience\"",
+  "klong-toey-scavenger-hunt|Complete: name: \"the Bangkok Scavenger Hunt offers\" → \"the Klong Toey Scavenger Hunt offers\"",
+  "chinatown-scavenger-hunt|Compact: price line removed: \"950 THB/Pax + 7% VAT (based on 60 pax, divided into 6 teams)\"",
+  "chinatown-scavenger-hunt|Compact: template length \"⏰ Activity Length: Approximately 1 hour\" → \"Approx. 1 hour\" (not shown in the text)",
+  "chinatown-scavenger-hunt|Compact: 3 emojis → line icons",
+  "chinatown-scavenger-hunt|Compact: name: \"The Chinatown Scavenger Hunt – Compact Edition is designed\" → \"The Compact version of the Chinatown Scavenger Hunt is designed\"",
+  "chinatown-scavenger-hunt|Compact: name: \"The Compact Edition is ideal\" → \"The Compact version is ideal\"",
+  "chinatown-scavenger-hunt|Intermediate: price line removed: \"1,190 THB/Pax + 7% VAT (based on 50 pax, divided into 5 teams)\"",
+  "chinatown-scavenger-hunt|Intermediate: template length \"⏰ Activity Length: Approximately 1.5/2 hours\" → \"Approx. 1.5–2 hours\" (not shown in the text)",
+  "chinatown-scavenger-hunt|Intermediate: 4 emojis → line icons",
+  "chinatown-scavenger-hunt|Intermediate: name: \"The Intermediate Scavenger Hunt – Chinatown Edition is\" → \"The Intermediate version of the Chinatown Scavenger Hunt is\"",
+  "chinatown-scavenger-hunt|Intermediate: name: \"The Intermediate Edition is ideal\" → \"The Intermediate version is ideal\"",
+  "chinatown-scavenger-hunt|Complete: price line removed: \"1,300 THB/Pax + 7% VAT (based on 50 pax, divided into 5 teams)\"",
+  "chinatown-scavenger-hunt|Complete: template length \"⏰ Activity Length: Approximately 2/2.5 hours\" → \"Approx. 2–2.5 hours\" (not shown in the text)",
+  "chinatown-scavenger-hunt|Complete: 6 emojis → line icons",
+  "chinatown-scavenger-hunt|Complete: name: \"The Complete Scavenger Hunt – Chinatown Edition is\" → \"The Complete version of the Chinatown Scavenger Hunt is\"",
+  "ancient-city-scavenger-hunt|Hunt only: price line removed: \"3,700 THB/Pax + 7% VAT (based on 50 pax, divided into 5 teams)\"",
+  "ancient-city-scavenger-hunt|Hunt only: template length \"⏰ Activity Length: Approximately 2 hours (+ Travelling time to get there)\" → \"Approx. 2 hours (+ travel time)\" (not shown in the text)",
+  "ancient-city-scavenger-hunt|Hunt only: 10 emojis → line icons",
+  "ancient-city-scavenger-hunt|Hunt only: name: \"The Scavenger Hunt at The Ancient City offers\" → \"The Ancient City Scavenger Hunt offers\"",
+  "ancient-city-scavenger-hunt|+ Cooking class: price line removed: \"Price:\"",
+  "ancient-city-scavenger-hunt|+ Cooking class: price line removed: \"4,900 THB/Pax + 7% VAT\"",
+  "ancient-city-scavenger-hunt|+ Cooking class: price line removed: \"With snack box and Thai dish buffet: 5,400 THB/Pax + 7% VAT\"",
+  "blossom-street-art: price line removed: \"Price: 2800 THB/Pax + 7% VAT (based on 10-20 participants, divided into 2 teams)\"",
+  "blossom-street-art: template length \"⏰ Activity Length: Approximately 3 hours\" → \"Approx. 3 hours\" (not shown in the text)",
+  "blossom-street-art: 7 emojis → line icons",
+  "blossom-street-art: name: \"Bangkok Bloom Quest is an exciting\" → \"The Blossom & Street Art Adventure is an exciting\"",
+  "blossom-street-art: name: \"Bangkok Bloom Quest offers\" → \"The Blossom & Street Art Adventure offers\"",
+  "detective-dash: claim cut: \"Bangkok’s most thrilling detective game – solve\" → \"A thrilling detective game across Bangkok – solve\"",
+  "detective-dash: price line removed: \"2,355 THB/Pax + 7% VAT (Pricing for 15 pax in 1 team)\"",
+  "detective-dash: template length \"Approx: 3–4 hours\" → \"Approx. 3–4 hours\" (not shown in the text)",
+  "detective-dash: 6 emojis → line icons",
+  "detective-dash: claim cut: \"Designed by an expert in gamification, it’s widely recognized as one of the most immersive and intellectually stimulating detective experiences in the world.\" → \"It was designed by an expert in gamification.\"",
+  "gps-hunt: price line removed: \"Indicative Rate: 950 THB per pax + 7% VAT\"",
+  "gps-hunt: price line removed: \"Based on: 51–100 pax\"",
+  "gps-hunt: template length \"Activity Length: Approximately 2h30 - 3 hours\" → \"Approx. 2.5–3 hours\" (not shown in the text)",
+  "gps-hunt: meta line removed: \"Format: App-based GPS scavenger hunt with game masters and budget challenges\"",
+  "gps-hunt: typo: \"Complimentary video teaser after the event (not pro)\" → \"Complimentary video teaser after the event\"",
+  "gps-hunt: 6 emojis → line icons",
+  "gps-hunt: name: \"The App-Based GPS Scavenger Hunt + Budget Challenges is an interactive team-building activity\" → \"The GPS Hunt is an interactive, app-based team-building activity\"",
+  "classic-escape-room: meta line removed: \"Group Size: 15 Pax\"",
+  "classic-escape-room: price line removed: \"Rate: 1,250 THB per person + 7% VAT per hour\"",
+  "classic-escape-room: template length \"Duration: 1 hour\" → \"Approx. 1 hour\" (not shown in the text)",
+  "classic-escape-room: 6 emojis → line icons",
+  "table-escape-room: price line removed: \"[X,XXX] THB/Pax + 7% VAT (based on [XX] pax, 10 pax per team/table)\"",
+  "table-escape-room: template length \"Approx: 2h30m\" → \"Approx. 2.5 hours\" (not shown in the text)",
+  "table-escape-room: 7 emojis → line icons",
+  "table-escape-room: claim cut: \"excitement of a world-class escape game\" → \"excitement of an escape game\"",
+  "table-escape-room: claim cut: \"Developed in collaboration with leading gamification specialists\" → \"Developed in collaboration with gamification specialists\"",
+  "table-escape-room: closing paragraph after the highlights → \"Why teams choose it\"",
+  "kids-amazing-race: no template: page text kept, no new sections",
+  "custom-amazing-race: no template: page text kept, no new sections",
+  "custom-scavenger-hunt: no template: page text kept, no new sections",
+  "bank-escape: no template: page text kept, no new sections",
+  "night-trail: repeated sentence removed from \"why\": \"Perfect for teams with tight schedules who want to start at 5 PM and enjoy an immersive evening of fun.\"",
+  "ancient-city-scavenger-hunt|+ Cooking class: highlights = base briefing + its 8 stages (with the base station details) + bonus missions + the cooking add-on",
+  "ancient-city-scavenger-hunt|+ Seaside lunch: no template: base text + \"The Ancient City hunt, then a meal with a view of the sea.\" (our data)",
+  "ancient-city-scavenger-hunt|+ Lunch & handcraft: no template: base text + \"The Ancient City hunt, a meal with a view of the sea, then a relaxed handcraft workshop: canvas bag painting, necklace and bracelet making, or plant pot painting.\" (our data)",
+  "table-escape-room: FLAG for Ben: template \"Approx 2h30m\", schedule adds up to 1h30 → \"Approx. 1.5 hours\" for now"
+ ]
+}

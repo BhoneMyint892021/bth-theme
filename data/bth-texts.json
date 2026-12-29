@@ -1,0 +1,578 @@
+{
+ "about": "Page texts written for the site by the theme (short plain English from the price sheet and the approved design). Used by Tools → BTH import → \"Create activity pages from data\" only; prices always come from bth-activities.json. Text in [square brackets] is a placeholder: it shows in the editor but never on the site.",
+ "categories": {
+  "amazing-race": {
+   "order": 1,
+   "h1": "Amazing Race in Bangkok",
+   "intro": "Teams race across Bangkok, solve challenges and win bonus points. Pick a trail by theme: food, culture, sport, night or the full-day Ultimate Trail.",
+   "facts": ["3 to 5 hours", "10 to 200+ people", "from {from} per person"],
+   "card": "Race across the city, solve challenges, win bonus points.",
+   "count_word": "trails",
+   "all_label": "All Amazing Race trails",
+   "read_more": ["Gastronomic Treasure Hunt", "Cultural Treasure Hunt", "Sport Treasure Hunt", "River Boat Race Treasure Hunt | River Boat Race", "Canal Boat Race Treasure Hunt | Canal Boat Race", "Kids Treasure Hunt"]
+  },
+  "scavenger-hunt": {
+   "order": 2,
+   "h1": "Scavenger Hunts in Bangkok",
+   "intro": "Short, fun hunts for teams on a tight schedule. Choose an area, then a length: Compact (1 hour), Intermediate or Complete.",
+   "facts": ["1 hour to full day", "10 to 200+ people", "from {from} per person"],
+   "card": "Short hunts in Klong Toey, Chinatown or the Ancient City.",
+   "count_word": "hunts",
+   "all_label": "All scavenger hunts",
+   "read_more": ["City Exploration Game", "Outdoor Treasure Hunt", "Ancient City", "Customized Treasure Hunt"]
+  },
+  "detective-hunt": {
+   "order": 3,
+   "h1": "Detective Hunts in Bangkok",
+   "intro": "Crack the case as a team: Detective Dash, our outdoor mystery around Klong Toey, or a high-pressure bank escape at Sukhumvit 24.",
+   "facts": ["1 to 4 hours", "5 to 60 people", "from {from} per person"],
+   "card": "Crack the case as a team: Detective Dash or a bank escape.",
+   "count_word": "games",
+   "all_label": "All detective games",
+   "read_more": ["Puzzle Hunt", "Escape Room Outdoor", "Hunt vs. Escape Room"]
+  },
+  "escape-rooms": {
+   "order": 4,
+   "h1": "Escape Rooms in Bangkok",
+   "intro": "Three ways to play: our indoor escape room at Sukhumvit 24, a tabletop escape game we bring to your venue, and Detective Dash, our outdoor detective game.",
+   "facts": ["1 to 4 hours", "5 to 150 people", "from {from} per person"],
+   "card": "Indoor escape room, a tabletop game at your venue, or Detective Dash, our outdoor detective game.",
+   "count_word": "games",
+   "all_label": "All escape games",
+   "read_more": ["Indoor Treasure Hunt", "Escape Room Outdoor", "Hunt vs. Escape Room"],
+   "seo_text": "Escape rooms suit teams that want a challenge built on brainpower rather than legwork. We run three formats in Bangkok, so you can pick the setting that fits your group and your day.\n\nThe Classic Escape Room is our indoor room at Sukhumvit 24. Teams work together against the clock to find clues, solve puzzles and complete missions in a themed room. A facilitator briefs the group, keeps the score and leads a short debrief at the end. It lasts about one hour.\n\nThe Table Escape Room brings the game to you: we set it up in your meeting or conference room. Ten players sit at each table, and each one gets a business role with their own files, tools or locked items, so nobody can win alone. Teams open puzzle boxes and safes, take on a digital challenge built around your company, and race to crack the final code. It takes about an hour and a half, debrief included.\n\nDetective Dash is the outdoor version: a detective mystery around Klong Toey for one to three teams, with codes, hidden clues and escape-room style puzzles across the neighbourhood.\n\nRain does not stop the two indoor games. Prices are per person and depend on your group size."
+  },
+  "gps-hunt": {
+   "order": 6,
+   "h1": "GPS Treasure Hunts",
+   "intro": "An app-based hunt: teams follow a live map on phones or tablets and complete photo and video challenges.",
+   "facts": ["[DURATION]", "[GROUP SIZE]", "[PRICE]"],
+   "card": "App-based hunt with live map and photo challenges.",
+   "count_word": "hunts",
+   "all_label": "About GPS hunts",
+   "read_more": ["GPS Based Treasure Hunt", "Digital Treasure Hunt", "AI Powered Treasure Hunt"],
+   "menu_notes": ["Good for | Large groups | Many teams at the same time | /large-group/", "Good for | Malls & big venues | Indoor or outdoor | /shopping-mall/", "How it works | Live map & photo challenges | Points update in real time"],
+   "seo_text": "The GPS Hunt is our app-based team game. Each team gets one phone with the game app, which guides them from checkpoint to checkpoint and sends their missions as they go. Teams solve problems and complete creative, cultural, photo and video challenges, then submit them in the app to earn points.\n\nIt is not a game you play alone with a screen. Game masters run the event on the ground: they brief the teams, support them during the game, keep the energy high and track the scores. Each team also gets a budget for some missions, such as buying local food, finding small items in local shops or talking with vendors, which makes the hunt part of the neighbourhood rather than just a route on a map.\n\nThe format suits corporate groups who want something modern, active and flexible: teams explore on their own while the event team keeps everything on track. It takes about two and a half to three hours and ends with the scores and the winner announcement.\n\nThe route, the missions and the price depend on your group and your area, so tell us your date and group size and we will send you a quote."
+  },
+  "night-hunts": {
+   "order": 5,
+   "h1": "Night Hunts in Bangkok",
+   "intro": "See Bangkok after dark: night markets, flower stalls, tuk tuks and Chinatown street food.",
+   "facts": ["Evening, 3–4 hours", "10 to 100 people", "from {from} per person"],
+   "card": "Bangkok after dark: night markets, tuk tuks and street food.",
+   "count_word": "hunts",
+   "all_label": "All night hunts",
+   "read_more": ["Night Time Treasure Hunt", "Asiatique", "Chinatown"],
+   "menu_notes": ["Good to know | Starts in the evening | 3–4 hours · cooler weather", "Good to know | Groups of 10 to 100 | Prices by group size"],
+   "seo_text": "Our night hunts are made for groups who are busy during the day, or who prefer the cooler hours after sunset. Both start in the evening and take teams through parts of Bangkok that come alive at night.\n\nThe Night Trail is an Amazing Race after work. Teams create their identity, then head to the 24-hour flower market at Pak Khlong Talat for their first missions: buying flowers for bracelet making, and roses to give to people along the way. Next come Thai dancing in a park with an instructor, a cocktail class and some karaoke practice. The evening ends at a riverside restaurant with a live band, where teams sing and share dinner. It takes about four hours.\n\nThe Night Food Tuk Tuk is all about food. Each team rides in its own tuk tuk with a driver. Teams make papaya salad near the Yodpiman flower market, then explore Chinatown with a food bingo sheet and a dessert hunt, earning points for every dish they find and every quiz answer. It takes about three hours, and you can add a dinner near the Chao Phraya River.\n\nNight hunts fit well between the end of a seminar and dinner, for groups of 10 to 100 people."
+  }
+ },
+ "category_faq": [
+  ["How many people can join?", "Most hunts work for 10 to 200 people. Smaller groups are possible on some hunts. Ask us for your group size."],
+  ["Can you pick us up from our hotel or office?", "Yes, the meeting point can be your hotel or office for most hunts. Transport can be added to the quote."],
+  ["What if it rains?", "{rain}"],
+  ["Can we see the full prices?", "Yes. Every activity page shows the price per person by group size."]
+ ],
+ "activity_faq": [
+  ["Can we change the route or add challenges?", "Yes. All hunts can be customised, and you can mix activities, for example adding a CSR element."],
+  ["Is there a minimum group size?", "Prices start at {min} people. Smaller groups are possible: ask us for a quote."],
+  ["What happens if it rains?", "{rain}"],
+  ["Can we see the full prices?", "Yes. Every activity page shows the price per person by group size."]
+ ],
+ "meeting_hotel": "Your hotel or office, or a meeting point we agree with you.",
+ "activities": {
+  "ultimate-trail": {
+   "order": 1,
+   "tagline": "Our best challenges and routes in one day, with lunch. Built for corporate teams.",
+   "card": "Our best challenges and routes in one day, with lunch.",
+   "menu_meta": "Approx. 4–5 hours · lunch included",
+   "menu_column": "Day trails",
+   "area": "Klong Toey & Bang Kachao",
+   "meeting": "{hotel}",
+   "know": ["Wear sporty, comfortable clothes and shoes", "Bottled water is provided during the race", "Lunch is included"],
+   "highlights": ["Our best challenges and routes in one day", "Lunch included", "Markets, temples and Bang Kachao, Bangkok’s green lung", "Builds team cohesion, communication and strategy"],
+   "versions": {
+    "Full day": {
+     "duration": "Approx. 4–5 hours",
+     "area": "Klong Toey & Bang Kachao",
+     "description": "The full Amazing Race experience. Teams race through Klong Toey and the green island of Bang Kachao, solve our best challenges and stop for lunch on the way."
+    }
+   }
+  },
+  "hybrid-ultimate-trail": {
+   "order": 2,
+   "tagline": "The Ultimate Trail with a twist: outdoor challenges first, then the second half indoors.",
+   "card": "Outdoor race first, indoor challenges for the second half.",
+   "menu_meta": "Approx. 4–5 hours · second half indoors",
+   "menu_column": "Day trails",
+   "area": "Klong Toey & Bang Kachao",
+   "meeting": "[Meeting point to confirm]",
+   "know": ["Wear sporty, comfortable clothes and shoes", "Bottled water is provided during the race", "You need a smartphone for this event", "Lunch is included"],
+   "highlights": ["Our best-selling Amazing Race challenges", "Second half indoors: no heat, no rain", "Lunch included", "Builds team cohesion"],
+   "versions": {
+    "Full day": {
+     "duration": "Approx. 4–5 hours",
+     "area": "Klong Toey & Bang Kachao",
+     "description": "Our best-selling Amazing Race challenges, with a twist. The first part is full of outdoor challenges. The second half moves indoors, so your team stays cool and dry, away from the heat and the rain. A full day, with lunch included."
+    }
+   }
+  },
+  "gastro-trail": {
+   "order": 3,
+   "tagline": "Discover Thai food through fun challenges in a giant local market.",
+   "card": "Food challenges in a giant local market.",
+   "menu_meta": "Approx. 3–4 hours · Klong Toey",
+   "menu_column": "Day trails",
+   "area": "Klong Toey",
+   "meeting": "{hotel}",
+   "know": ["Wear sporty, comfortable clothes and shoes", "Bottled water is provided during the race", "Tell us about food allergies when you book"],
+   "highlights": ["Shop for ingredients in a giant local market", "Blindfold food tasting challenge", "Learn to order your favourite dishes in Thai"],
+   "versions": {
+    "Half day": {
+     "duration": "Approx. 3–4 hours",
+     "area": "Klong Toey",
+     "description": "A food-themed Amazing Race. Teams choose and buy ingredients in a giant local market, take on a blindfold tasting challenge and learn to order their favourite dishes in Thai."
+    }
+   }
+  },
+  "cultural-trail": {
+   "order": 4,
+   "tagline": "Skip the tourist spots and discover real local life, with locals as your guides.",
+   "card": "Meet locals and learn Thai culture away from the tourist spots.",
+   "menu_meta": "Approx. 3.5 hours · Golden Mount",
+   "menu_column": "Day trails",
+   "area": "Ratchathewi & Golden Mount",
+   "meeting": "{hotel}",
+   "know": ["Wear sporty, comfortable clothes and shoes", "Bottled water is provided during the race"],
+   "highlights": ["Away from the usual tourist spots", "Talk with locals and see real local life", "Learn Thai culture while you play"],
+   "versions": {
+    "Half day": {
+     "duration": "Approx. 3.5 hours",
+     "area": "Ratchathewi & Golden Mount",
+     "description": "Get away from the classic tourist spots. Teams explore real local life between Ratchathewi and the Golden Mount, talk with locals and learn about Thai culture in a fun atmosphere."
+    }
+   }
+  },
+  "sport-trail": {
+   "order": 5,
+   "tagline": "Test your team at famous Thai sports: petanque, Thai boxing, Thai dancing and more.",
+   "card": "Petanque, Thai boxing, Thai dancing, takraw and more.",
+   "menu_meta": "Approx. 3–4 hours · Bang Kachao",
+   "menu_column": "Day trails",
+   "area": "Bang Kachao",
+   "meeting": "{hotel}",
+   "know": ["Wear sporty, comfortable clothes and shoes", "Bottled water is provided during the race"],
+   "highlights": ["Petanque, Thai boxing and Thai dancing", "Takraw and more famous Thai sports", "Friendly competition between teams"],
+   "versions": {
+    "Half day": {
+     "duration": "Approx. 3–4 hours",
+     "area": "Bang Kachao",
+     "description": "A fun, sporty way to spend your energy. Teams challenge each other at the most famous Thai sports: petanque, Thai boxing, Thai dancing, takraw and more. A sporty and cultural day out."
+    }
+   }
+  },
+  "night-trail": {
+   "order": 7,
+   "tagline": "The Amazing Race after dark, ending with a festive dinner by the river.",
+   "card": "The Amazing Race after dark, with dinner by the river.",
+   "menu_meta": "Evening · Pak Khlong Talat",
+   "menu_column": "Night race",
+   "area": "Pak Khlong Talat",
+   "meeting": "{hotel}",
+   "know": ["Wear sporty, comfortable clothes and shoes", "Bring a spare shirt to change"],
+   "highlights": ["Night-time Amazing Race challenges", "Thai cocktail class and singing with a live band", "Dinner at our private venue on the river pier"],
+   "versions": {
+    "Half day": {
+     "duration": "Approx. 4 hours",
+     "area": "Pak Khlong Talat",
+     "description": "Fun challenges through the evening, then a festive dinner at our private venue on the river pier: a Thai cocktail class, a singing session with a live band and a delicious dinner while the sun sets over the Chao Phraya temples."
+    }
+   }
+  },
+  "kids-amazing-race": {
+   "order": 8,
+   "tagline": "A team race for kids aged 7 to 11: water-gun battles, bowling, an egg-roll trail and a mini Olympiad, with our team looking after them all the way.",
+   "card": "Team games for kids aged 7–11, with snacks and a trophy.",
+   "menu_meta": "Ages 7–11 · games & snacks",
+   "menu_column": "For every group",
+   "area": "[AREA]",
+   "meeting": "[ask us]",
+   "know": ["Our team supervises the kids from start to finish", "Snacks are included", "Can be a birthday party: we handle the planning"],
+   "highlights": ["Water-gun tag, team against team", "Bowling and an egg-roll trail", "A mini Olympiad", "Games to learn about Thai culture", "A trophy for the winning team"],
+   "versions": {},
+   "group": "Kids aged 7–11"
+  },
+  "chao-phraya-boat-race": {
+   "order": 6,
+   "tagline": "An Amazing Race on the Chao Phraya River: each team races in its own long-tail boat, with challenges at a flower market, a riverside temple and a park.",
+   "card": "Race along the Chao Phraya River in your own long-tail boat.",
+   "menu_meta": "Approx. 4–5 hours · river",
+   "menu_column": "On the water",
+   "area": "Chao Phraya River",
+   "meeting": "{hotel}",
+   "know": ["Wear sporty, comfortable clothes and shoes", "Bottled water is provided during the race", "Life jackets are provided"],
+   "highlights": ["Each team races in its own long-tail boat", "Flower market, temple and park challenges along the river", "Life jackets provided"],
+   "versions": {
+    "Chao Phraya": {
+     "duration": "Approx. 4–5 hours",
+     "area": "Chao Phraya River",
+     "description": "Paddle and race with challenges along the Chao Phraya River.",
+     "menu_meta": "Approx. 4–5 hours · river"
+    }
+   }
+  },
+  "canal-boat-race": {
+   "order": 7,
+   "tagline": "An Amazing Race through Bangkok’s old canals by long-tail boat, with temple, market and orchid farm challenges along the way.",
+   "card": "Race through the old canals of Bangkok by long-tail boat.",
+   "menu_meta": "Approx. 4–5 hours · Wat Krachom Thong",
+   "menu_column": "On the water",
+   "area": "Wat Krachom Thong",
+   "meeting": "{hotel}",
+   "know": ["Wear sporty, comfortable clothes and shoes", "Bottled water is provided during the race", "Life jackets are provided"],
+   "highlights": ["Each team races in its own long-tail boat", "Temple, market and orchid farm challenges along the canals", "Life jackets provided"],
+   "versions": {
+    "Canals": {
+     "duration": "Approx. 4–5 hours",
+     "area": "Wat Krachom Thong",
+     "description": "Race through the old canals of Bangkok, around Wat Krachom Thong.",
+     "menu_meta": "Approx. 4–5 hours · Wat Krachom Thong"
+    }
+   }
+  },
+  "custom-amazing-race": {
+   "order": 9,
+   "tagline": "Your route, your goals, your brand: an Amazing Race built for your group.",
+   "card": "Your route, your goals, your brand.",
+   "menu_meta": "Your route, your goals",
+   "menu_column": "For every group",
+   "area": "Your choice",
+   "meeting": "{hotel}",
+   "know": ["Wear sporty, comfortable clothes and shoes", "Bottled water is provided during the race"],
+   "highlights": ["Route and challenges designed for your group", "Culture, food or your own team-building theme", "Team building, fun and exploration in one day"],
+   "versions": {
+    "Custom": {
+     "duration": "Half day (3–4 hours)",
+     "area": "Your choice",
+     "description": "A fully personalised adventure, designed around your group’s interests. Culture, food or a team-building theme: we tailor every part of the race to your needs. A one-of-a-kind mix of team building, fun and exploration."
+    }
+   }
+  },
+  "klong-toey-scavenger-hunt": {
+   "order": 10,
+   "tagline": "A fast, fun hunt around Bangkok’s biggest fresh market. Pick 1, 2 or 3 areas.",
+   "card": "Market, riverside temple and botanical garden challenges.",
+   "menu_meta": "Approx. 1–2.5 hours · 3 versions",
+   "menu_column": "Klong Toey",
+   "menu_versions": true,
+   "area": "Khlong Toei Market",
+   "meeting": "FYI Center (Klong Toey), or another meeting point on request",
+   "know": ["Wear sporty, comfortable clothes and shoes", "Bottled water is provided", "You need a smartphone for this event"],
+   "highlights": [],
+   "versions": {
+    "Compact": {
+     "duration": "Approx. 1 hour",
+     "area": "Khlong Toei Market",
+     "description": "Perfect for teams on a tight schedule or budget. One location: the lively Khlong Toei Market, with 15 challenges about local culture, food and daily life.",
+     "highlights": ["1 area: Khlong Toei Market", "15 challenges", "Fits into a short break or before a dinner"],
+     "menu_meta": "Approx. 1 hour · market"
+    },
+    "Intermediate": {
+     "duration": "Approx. 1.5–2 hours",
+     "area": "Khlong Toei Market",
+     "description": "Two acts. Start with 15 challenges in Khlong Toei Market, then hop on a tuk tuk to a riverside temple in a real local neighbourhood for 15 more.",
+     "highlights": ["2 areas: market and riverside temple", "30 challenges", "Tuk tuk ride between areas"],
+     "menu_meta": "Approx. 1.5–2 hours · market + temple"
+    },
+    "Complete": {
+     "duration": "Approx. 2.5 hours",
+     "area": "Khlong Toei Market",
+     "description": "Three acts. Market challenges, a tuk tuk to the riverside temple, then a finale in a large botanical garden with nature and creative challenges.",
+     "highlights": ["3 areas: market, temple and botanical garden", "15 challenges per area", "The most complete version"],
+     "menu_meta": "Approx. 2.5 hours · 3 areas"
+    }
+   }
+  },
+  "chinatown-scavenger-hunt": {
+   "order": 11,
+   "tagline": "Race through Chinatown’s temples, street food and neon-lit streets as a team.",
+   "card": "Temples, street food and the busy streets of Yaowarat.",
+   "menu_meta": "Approx. 1–2.5 hours · 3 versions",
+   "menu_column": "Chinatown",
+   "menu_versions": true,
+   "area": "Chinatown (Yaowarat)",
+   "meeting": "[Exact meeting point to confirm]",
+   "know": ["Wear sporty, comfortable clothes and shoes", "Bottled water is provided", "You need a smartphone for this event"],
+   "highlights": [],
+   "versions": {
+    "Compact": {
+     "duration": "Approx. 1 hour",
+     "area": "Chinatown (Yaowarat)",
+     "description": "Start at Mongkon Kamalawat Temple (Wat Leng Noei Yi), with challenges around its architecture and quiet courtyard. Then race through Chinatown (Yaowarat), famous for its street food and traditional Chinese shops. The first team to finish all challenges wins.",
+     "highlights": ["2 stops: Wat Leng Noei Yi and Yaowarat", "Culture and street food challenges", "The first team to finish wins"]
+    },
+    "Intermediate": {
+     "duration": "Approx. 1.5–2 hours",
+     "area": "Chinatown (Yaowarat)",
+     "description": "Three stops. Start at Hua Lamphong Railway Station, a landmark with grand European-style architecture. Next, Mongkon Kamalawat Temple (Wat Leng Noei Yi), the largest Chinese Buddhist temple in Bangkok. Finish in Chinatown (Yaowarat) with the last challenges and street food tasting.",
+     "highlights": ["3 stops: Hua Lamphong, Wat Leng Noei Yi and Yaowarat", "Taste street food in Chinatown", "The first team to finish wins"]
+    },
+    "Complete": {
+     "duration": "Approx. 2–2.5 hours",
+     "area": "Chinatown (Yaowarat)",
+     "description": "The full race. Start at Hua Lamphong MRT Station and make your way to the historic Hua Lamphong Railway Station for challenges about its railway heritage. Then explore Mongkon Kamalawat Temple (Wat Leng Noei Yi) with cultural tasks, and finish with food challenges in Chinatown (Yaowarat).",
+     "highlights": ["3 stops, from Hua Lamphong to Yaowarat", "Railway, temple and food challenges", "The most complete version"]
+    }
+   }
+  },
+  "ancient-city-scavenger-hunt": {
+   "order": 12,
+   "tagline": "Race through centuries of Thai history, among replicas of Thailand’s most famous temples and palaces.",
+   "card": "Add a cooking class, seaside lunch or handcraft workshop.",
+   "menu_meta": "2 hours to full day · 4 packages",
+   "menu_column": "More hunts",
+   "area": "Ancient City, Samut Prakan",
+   "meeting": "[Meeting point to confirm]",
+   "know": ["Wear sporty, comfortable clothes and shoes", "Bottled water is provided during the race", "You need a smartphone for this event"],
+   "highlights": [],
+   "versions": {
+    "Hunt only": {
+     "duration": "Approx. 2 hours (+ travel time)",
+     "area": "Ancient City, Samut Prakan",
+     "description": "Step into a living museum. Teams solve clues, complete missions and uncover hidden stories among replicas of Thailand’s most famous temples, palaces and monuments.",
+     "highlights": ["Clues and missions in the Ancient City", "Replicas of Thailand’s famous temples and palaces", "Teamwork and culture in one place"]
+    },
+    "+ Cooking class": {
+     "duration": "Half day (3–4 hours)",
+     "area": "Ancient City, Samut Prakan",
+     "description": "The Ancient City hunt, then a cooking class: follow a traditional recipe or create a new dish of your own, present it to our Iron Chef and earn points.",
+     "highlights": ["The Ancient City hunt", "Cooking class", "Present your dish to our Iron Chef for points"]
+    },
+    "+ Seaside lunch": {
+     "duration": "Half day (3–4 hours)",
+     "area": "Ancient City, Samut Prakan",
+     "description": "The Ancient City hunt, then a meal with a view of the sea.",
+     "highlights": ["The Ancient City hunt", "Lunch with a view of the sea"]
+    },
+    "+ Lunch & handcraft": {
+     "duration": "Full day (4–5 hours)",
+     "area": "Ancient City, Samut Prakan",
+     "description": "The Ancient City hunt, a meal with a view of the sea, then a relaxed handcraft workshop: canvas bag painting, necklace and bracelet making, or plant pot painting.",
+     "highlights": ["The Ancient City hunt", "Lunch with a view of the sea", "Handcraft workshop"]
+    }
+   },
+   "menu_name": "Ancient City"
+  },
+  "blossom-street-art": {
+   "order": 13,
+   "tagline": "Flowers, tuk tuks and street art: the best of old Bangkok in one team adventure.",
+   "card": "Flowers, tuk tuks and street art in old Bangkok.",
+   "menu_meta": "Approx. 3 hours · Flower Market, Songwat",
+   "menu_column": "More hunts",
+   "area": "Flower Market, Songwat & Chinatown",
+   "meeting": "{hotel}",
+   "know": ["Wear sporty, comfortable clothes and shoes", "Bottled water is provided during the race"],
+   "highlights": ["Flower Hunt in the Flower Market", "Make your own traditional flower bracelet", "Public tuk tuk ride and street missions in Songwat and Chinatown"],
+   "versions": {
+    "Half day": {
+     "duration": "Approx. 3 hours",
+     "area": "Flower Market, Songwat & Chinatown",
+     "description": "Explore the Flower Market with a fun Flower Hunt, make your own traditional flower bracelet, ride a real public tuk tuk, then complete scavenger hunt missions through the creative streets of Songwat and the busy alleys of Chinatown. Built for teamwork, creativity and problem-solving."
+    }
+   },
+   "menu_name": "Blossom & Street Art"
+  },
+  "custom-scavenger-hunt": {
+   "order": 14,
+   "tagline": "A scavenger hunt built around your group, your venue or your theme.",
+   "card": "A hunt built around your venue or theme.",
+   "menu_meta": "Half day · your theme",
+   "menu_column": "More hunts",
+   "area": "Your choice",
+   "meeting": "{hotel}",
+   "know": ["Wear sporty, comfortable clothes and shoes", "Bottled water is provided during the race"],
+   "highlights": ["Designed around your group", "Culture, food or your own team-building theme", "Team building, fun and exploration"],
+   "versions": {
+    "Custom": {
+     "duration": "Half day (3–4 hours)",
+     "area": "Your choice",
+     "description": "A fully personalised hunt, designed around your group’s interests: culture, food or a team-building theme. We tailor every part of it to your needs, for a one-of-a-kind mix of team building, fun and exploration."
+    }
+   }
+  },
+  "detective-dash": {
+   "order": 15,
+   "tagline": "Our own detective game: a mystery set around Klong Toey. Crack the codes, solve escape-room style puzzles and explore the neighbourhood until your team closes the case.",
+   "card": "A detective mystery around Klong Toey: codes, puzzles and one case to close.",
+   "menu_meta": "Approx. 3–4 hours · Klong Toey · 1–3 teams; escape-rooms: Detective Dash · Approx. 3–4 hours · Klong Toey",
+   "menu_name": "escape-rooms: Outdoor Escape Game",
+   "menu_column": "Outdoor; escape-rooms: Outdoor version",
+   "area": "Klong Toey",
+   "meeting": "{hotel}",
+   "know": ["Wear comfortable clothes and shoes", "Water can be provided during the activity"],
+   "highlights": ["A detective mystery set around Klong Toey", "Crack codes and solve escape-room style puzzles", "Explore the neighbourhood while you follow the clues", "Approx. 3–4 hours, for 1, 2 or 3 teams"],
+   "versions": {
+    "1 team": {
+     "duration": "Approx. 3–4 hours",
+     "area": "Klong Toey",
+     "description": "An adventure full of detective games, but not a typical hunt. We worked with international gamification experts to mix the best parts of different trails and hunts into one engaging detective game. Played as one team."
+    },
+    "2 teams": {
+     "duration": "Approx. 3–4 hours",
+     "area": "Klong Toey",
+     "description": "An adventure full of detective games, but not a typical hunt. We worked with international gamification experts to mix the best parts of different trails and hunts into one engaging detective game. Played as two teams."
+    },
+    "3 teams": {
+     "duration": "Approx. 3–4 hours",
+     "area": "Klong Toey",
+     "description": "An adventure full of detective games, but not a typical hunt. We worked with international gamification experts to mix the best parts of different trails and hunts into one engaging detective game. Played as three teams."
+    }
+   }
+  },
+  "classic-escape-room": {
+   "order": 16,
+   "tagline": "An immersive escape room: puzzles, creative problem-solving and teamwork.",
+   "card": "Indoor escape room for 15–20 people.",
+   "menu_meta": "Approx. 1 hour · Sukhumvit Area",
+   "menu_column": "Indoor",
+   "area": "Sukhumvit Area",
+   "meeting": "{hotel}",
+   "know": ["Wear comfortable clothes and shoes", "Water can be provided during the activity"],
+   "highlights": ["Challenging puzzles and creative problem-solving", "Builds communication, teamwork and critical thinking", "Good for groups of all kinds"],
+   "versions": {
+    "1 hour": {
+     "duration": "Approx. 1 hour",
+     "area": "Sukhumvit Area",
+     "description": "An immersive escape room that mixes challenging puzzles, creative problem-solving and team play. Designed to build communication, teamwork and critical thinking, for a memorable adventure."
+    }
+   }
+  },
+  "table-escape-room": {
+   "order": 17,
+   "tagline": "A tabletop escape game we bring to your office or hotel.",
+   "card": "A tabletop escape game we bring to your office or hotel.",
+   "menu_meta": "Approx. 1.5 hours · tabletop game",
+   "menu_column": "At your venue",
+   "area": "At your venue",
+   "meeting": "At your venue: your office or hotel.",
+   "know": ["Wear comfortable clothes and shoes", "Water can be provided during the activity"],
+   "highlights": ["Played at your own venue", "Puzzles and hidden clues on the table", "Race to unlock the final safe"],
+   "versions": {
+    "1 hour": {
+     "duration": "Approx. 1.5 hours",
+     "area": "At your venue",
+     "description": "A fun, immersive tabletop escape room that brings puzzles, hidden clues and exciting challenges straight to your table. Teams race to unlock the final safe, building teamwork, communication and problem-solving. Good for corporate groups of all kinds."
+    }
+   }
+  },
+  "bank-escape": {
+   "order": 18,
+   "tagline": "A high-pressure bank escape: strategic puzzles and team missions.",
+   "card": "Puzzles and team missions in a high-pressure bank escape.",
+   "menu_meta": "Approx. 1–1.5 hours · Sukhumvit Area",
+   "menu_column": "Indoor",
+   "area": "Sukhumvit Area",
+   "meeting": "{hotel}",
+   "know": ["Wear sporty, comfortable clothes and shoes", "Bottled water is provided during the game"],
+   "highlights": ["Immersive challenges and strategic puzzles", "Team missions under pressure", "For 1, 2 or 3 teams"],
+   "versions": {
+    "1 team": {
+     "duration": "Approx. 1–1.5 hours",
+     "area": "Sukhumvit Area",
+     "description": "A thrilling bank escape with immersive challenges, strategic puzzles and team missions. Built to improve communication, sharpen problem-solving and build teamwork under pressure. Played as one team."
+    },
+    "2 teams": {
+     "duration": "Approx. 1–1.5 hours",
+     "area": "Sukhumvit Area",
+     "description": "A thrilling bank escape with immersive challenges, strategic puzzles and team missions. Built to improve communication, sharpen problem-solving and build teamwork under pressure. Played as two teams."
+    },
+    "3 teams": {
+     "duration": "Approx. 1–1.5 hours",
+     "area": "Sukhumvit Area",
+     "description": "A thrilling bank escape with immersive challenges, strategic puzzles and team missions. Built to improve communication, sharpen problem-solving and build teamwork under pressure. Played as three teams."
+    }
+   }
+  },
+  "wine-cluedo": {
+   "order": 21,
+   "tagline": "A wine murder mystery at your venue: taste mystery wines, question the suspects and solve the case as a team.",
+   "card": "A murder mystery with wine tasting, played at your venue.",
+   "menu_meta": "Approx. 1–1.5 hours · at your venue",
+   "menu_column": "At your venue",
+   "area": "At your venue",
+   "group": "10 to 40 people",
+   "meeting": "At your venue: your hotel, office or restaurant.",
+   "know": ["Adults only: the game includes wine tasting", "No wine knowledge needed"],
+   "highlights": ["Taste mystery wines: each one is a clue", "Question the suspects and search for hidden clues", "Solve the murder mystery together as a team"],
+   "versions": {
+    "1 team": {
+     "duration": "Approx. 1–1.5 hours",
+     "area": "At your venue",
+     "description": "A murder mystery with a glass in hand. Teams taste mystery wines, question the suspects, look for hidden clues and put the pieces together to solve the case. No wine knowledge needed. Played as one team."
+    },
+    "2 teams": {
+     "duration": "Approx. 1–1.5 hours",
+     "area": "At your venue",
+     "description": "A murder mystery with a glass in hand. Teams taste mystery wines, question the suspects, look for hidden clues and put the pieces together to solve the case. No wine knowledge needed. Played as two teams."
+    },
+    "3 teams": {
+     "duration": "Approx. 1–1.5 hours",
+     "area": "At your venue",
+     "description": "A murder mystery with a glass in hand. Teams taste mystery wines, question the suspects, look for hidden clues and put the pieces together to solve the case. No wine knowledge needed. Played as three teams."
+    }
+   }
+  },
+  "gps-hunt": {
+   "order": 19,
+   "tagline": "An app-based hunt: teams follow a live map on phones or tablets and complete photo and video challenges.",
+   "card": "App-based hunt with live map and photo challenges.",
+   "menu_meta": "Teams play on phones or tablets",
+   "menu_column": "App-based",
+   "area": "[LOCATION]",
+   "meeting": "[MEETING POINT]",
+   "know": ["[Good to know lines from Ben]"],
+   "highlights": ["[Highlights from Ben]"],
+   "versions": {},
+   "length": "Approx. 2.5–3 hours"
+  },
+  "night-food-tuk-tuk": {
+   "order": 20,
+   "tagline": "An evening of tuk tuks, street food and Thai desserts in Chinatown.",
+   "card": "Tuk tuks, street food, cooking and Thai desserts.",
+   "menu_meta": "Evening · Chinatown",
+   "menu_column": "Night food",
+   "menu_versions": true,
+   "area": "Chinatown",
+   "meeting": "[Exact meeting point in Chinatown to confirm]",
+   "know": ["Wear sporty, comfortable clothes and shoes", "Perfect for foodies", "Tell us about food allergies when you book"],
+   "highlights": [],
+   "versions": {
+    "Food tour": {
+     "duration": "Approx. 3 hours",
+     "area": "Chinatown",
+     "description": "Ride Bangkok’s famous tuk tuks through Chinatown at night. Cook local food, find hidden street-food stalls and finish with Thai desserts.",
+     "highlights": ["Tuk tuk rides between stops", "Cook a local dish", "Hidden street-food gems and Thai desserts"],
+     "menu_name": "Night Food Tuk Tuk",
+     "menu_meta": "Evening · Chinatown"
+    },
+    "+ Dinner": {
+     "duration": "Approx. 3 hours",
+     "area": "Chinatown",
+     "description": "The same night out, ending with a relaxing dinner near the Chao Phraya River.",
+     "highlights": ["Everything in the food tour", "Dinner near the Chao Phraya River", "Bring a spare shirt to change"],
+     "menu_meta": "Evening · Chinatown",
+     "menu_name": "Night Food Tuk Tuk + Dinner"
+    }
+   }
+  }
+ },
+ "faq_rain": {
+  "about": "Answer to the rain question, by category ({rain} in the questions above). \"default\": pages without one category.",
+  "scavenger-hunt": "We provide raincoats and the hunt goes on.",
+  "amazing-race": "We have a plan B with shelter along the route, so the race goes on.",
+  "night-hunts": "We have a plan B with shelter along the route, so the race goes on.",
+  "detective-hunt": "The indoor parts of the game go on as planned.",
+  "escape-rooms": "The Classic Escape Room and the Table Escape Room are played indoors, so rain does not stop them. On Detective Dash, the indoor parts go on as planned.",
+  "default": "Scavenger hunts: we provide raincoats and the hunt goes on. Amazing Race trails: we have a plan B with shelter along the route. Detective and escape games: the indoor parts go on as planned."
+ }
+}

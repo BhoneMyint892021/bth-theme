@@ -1,0 +1,1370 @@
+[
+    {
+        "name": "Google",
+        "file": "google.webp",
+        "width": 383,
+        "height": 126
+    },
+    {
+        "name": "Microsoft",
+        "file": "microsoft.webp",
+        "width": 117,
+        "height": 160
+    },
+    {
+        "name": "Amazon",
+        "file": "amazon.webp",
+        "width": 155,
+        "height": 47
+    },
+    {
+        "name": "Netflix",
+        "file": "netflix.webp",
+        "width": 400,
+        "height": 117
+    },
+    {
+        "name": "Coca-Cola",
+        "file": "coca-cola.webp",
+        "width": 400,
+        "height": 126
+    },
+    {
+        "name": "Huawei",
+        "file": "huawei.webp",
+        "width": 160,
+        "height": 160
+    },
+    {
+        "name": "Nestlé",
+        "file": "nestl-e.webp",
+        "width": 150,
+        "height": 46
+    },
+    {
+        "name": "Grab",
+        "file": "grab.webp",
+        "width": 286,
+        "height": 101
+    },
+    {
+        "name": "Shopee",
+        "file": "shopee.webp",
+        "width": 400,
+        "height": 128
+    },
+    {
+        "name": "Thai Airways",
+        "file": "thai-airways.webp",
+        "width": 145,
+        "height": 48
+    },
+    {
+        "name": "Siemens",
+        "file": "siemens.webp",
+        "width": 146,
+        "height": 25
+    },
+    {
+        "name": "Hilton",
+        "file": "hilton.webp",
+        "width": 298,
+        "height": 110
+    },
+    {
+        "name": "Marriott",
+        "file": "marriott.webp",
+        "width": 148,
+        "height": 61
+    },
+    {
+        "name": "DHL",
+        "file": "dhl.webp",
+        "width": 111,
+        "height": 25
+    },
+    {
+        "name": "Agoda",
+        "file": "agoda.webp",
+        "width": 120,
+        "height": 61
+    },
+    {
+        "name": "PwC",
+        "file": "pwc.webp",
+        "width": 210,
+        "height": 160
+    },
+    {
+        "name": "KPMG",
+        "file": "kpmg.webp",
+        "width": 150,
+        "height": 58
+    },
+    {
+        "name": "Booking.com",
+        "file": "booking-com.webp",
+        "width": 400,
+        "height": 76
+    },
+    {
+        "name": "Bangkok Bank",
+        "file": "bangkok-bank.webp",
+        "width": 150,
+        "height": 46
+    },
+    {
+        "name": "Deutsche Bank",
+        "file": "deutsche-bank.webp",
+        "width": 300,
+        "height": 160
+    },
+    {
+        "name": "Gucci",
+        "file": "gucci.webp",
+        "width": 153,
+        "height": 160
+    },
+    {
+        "name": "McDonald's",
+        "file": "mcdonald-s.webp",
+        "width": 142,
+        "height": 113
+    },
+    {
+        "name": "Sony Music",
+        "file": "sony-music.webp",
+        "width": 144,
+        "height": 160
+    },
+    {
+        "name": "True",
+        "file": "true.webp",
+        "width": 128,
+        "height": 48
+    },
+    {
+        "name": "Lenovo",
+        "file": "lenovo.webp",
+        "width": 160,
+        "height": 160
+    },
+    {
+        "name": "Adobe",
+        "file": "adobe.webp",
+        "width": 141,
+        "height": 160
+    },
+    {
+        "name": "TikTok",
+        "file": "tiktok.webp",
+        "width": 141,
+        "height": 160
+    },
+    {
+        "name": "AirAsia",
+        "file": "airasia.webp",
+        "width": 160,
+        "height": 160
+    },
+    {
+        "name": "foodpanda",
+        "file": "foodpanda.webp",
+        "width": 164,
+        "height": 160
+    },
+    {
+        "name": "Dell",
+        "file": "dell.webp",
+        "width": 160,
+        "height": 160
+    },
+    {
+        "name": "HP",
+        "file": "hp.webp",
+        "width": 160,
+        "height": 160
+    },
+    {
+        "name": "Prudential",
+        "file": "prudential.webp",
+        "width": 173,
+        "height": 160
+    },
+    {
+        "name": "Bangkok Airways",
+        "file": "bangkok-airways.webp",
+        "width": 150,
+        "height": 75
+    },
+    {
+        "name": "Bacardi",
+        "file": "bacardi.webp",
+        "width": 129,
+        "height": 75
+    },
+    {
+        "name": "Philips",
+        "file": "philips.webp",
+        "width": 213,
+        "height": 39
+    },
+    {
+        "name": "Klook",
+        "file": "klook.webp",
+        "width": 117,
+        "height": 160
+    },
+    {
+        "name": "J.P. Morgan",
+        "file": "j-p-morgan.webp",
+        "width": 201,
+        "height": 160
+    },
+    {
+        "name": "Urgo",
+        "file": "urgo.webp",
+        "width": 400,
+        "height": 87
+    },
+    {
+        "name": "Dow Jones",
+        "file": "dow-jones.webp",
+        "width": 155,
+        "height": 160
+    },
+    {
+        "name": "Kodak",
+        "file": "kodak.webp",
+        "width": 186,
+        "height": 160
+    },
+    {
+        "name": "Bosch",
+        "file": "bosch.webp",
+        "width": 400,
+        "height": 89
+    },
+    {
+        "name": "DB Schenker",
+        "file": "db-schenker.webp",
+        "width": 367,
+        "height": 63
+    },
+    {
+        "name": "Westin Hotels & Resorts",
+        "file": "westin-hotels-resorts.webp",
+        "width": 150,
+        "height": 51
+    },
+    {
+        "name": "The World Bank",
+        "file": "the-world-bank.webp",
+        "width": 309,
+        "height": 160
+    },
+    {
+        "name": "BB Energy",
+        "file": "bb-energy.webp",
+        "width": 126,
+        "height": 160
+    },
+    {
+        "name": "European Union",
+        "file": "european-union.webp",
+        "width": 294,
+        "height": 82
+    },
+    {
+        "name": "DP World",
+        "file": "dp-world.webp",
+        "width": 400,
+        "height": 89
+    },
+    {
+        "name": "Accor",
+        "file": "accor.webp",
+        "width": 149,
+        "height": 42
+    },
+    {
+        "name": "BNY Mellon",
+        "file": "bny-mellon.webp",
+        "width": 400,
+        "height": 75
+    },
+    {
+        "name": "Chubb",
+        "file": "chubb.webp",
+        "width": 209,
+        "height": 22
+    },
+    {
+        "name": "BRED Banque Populaire",
+        "file": "bred-banque-populaire.webp",
+        "width": 400,
+        "height": 140
+    },
+    {
+        "name": "DBS",
+        "file": "dbs.webp",
+        "width": 277,
+        "height": 81
+    },
+    {
+        "name": "AWS",
+        "file": "aws.webp",
+        "width": 268,
+        "height": 160
+    },
+    {
+        "name": "Jetstar",
+        "file": "jetstar.webp",
+        "width": 400,
+        "height": 109
+    },
+    {
+        "name": "ByteDance",
+        "file": "bytedance.webp",
+        "width": 400,
+        "height": 71
+    },
+    {
+        "name": "Temasek",
+        "file": "temasek.webp",
+        "width": 400,
+        "height": 55
+    },
+    {
+        "name": "Cisco",
+        "file": "cisco.webp",
+        "width": 303,
+        "height": 160
+    },
+    {
+        "name": "Tesco Lotus",
+        "file": "tesco-lotus.webp",
+        "width": 210,
+        "height": 110
+    },
+    {
+        "name": "Caterpillar",
+        "file": "caterpillar.webp",
+        "width": 264,
+        "height": 160
+    },
+    {
+        "name": "The Church of Jesus Christ of Latter-day Saints",
+        "file": "the-church-of-jesus-christ-of-latter-day-saints.webp",
+        "width": 81,
+        "height": 160
+    },
+    {
+        "name": "Bumrungrad International Hospital",
+        "file": "bumrungrad-international-hospital.webp",
+        "width": 150,
+        "height": 65
+    },
+    {
+        "name": "Asian Tigers Mobility",
+        "file": "asian-tigers-mobility.webp",
+        "width": 150,
+        "height": 44
+    },
+    {
+        "name": "Euro-Center",
+        "file": "euro-center.webp",
+        "width": 248,
+        "height": 160
+    },
+    {
+        "name": "Vittoria",
+        "file": "vittoria.webp",
+        "width": 150,
+        "height": 60
+    },
+    {
+        "name": "Rich's",
+        "file": "rich-s.webp",
+        "width": 150,
+        "height": 75
+    },
+    {
+        "name": "TRP",
+        "file": "trp.webp",
+        "width": 150,
+        "height": 44
+    },
+    {
+        "name": "Wärtsilä",
+        "file": "w-artsil-a.webp",
+        "width": 263,
+        "height": 160
+    },
+    {
+        "name": "Rocket Internet",
+        "file": "rocket-internet.webp",
+        "width": 187,
+        "height": 15
+    },
+    {
+        "name": "o9 Solutions",
+        "file": "o9-solutions.webp",
+        "width": 348,
+        "height": 160
+    },
+    {
+        "name": "Brita",
+        "file": "brita.webp",
+        "width": 340,
+        "height": 71
+    },
+    {
+        "name": "JobsDB",
+        "file": "jobsdb.webp",
+        "width": 140,
+        "height": 35
+    },
+    {
+        "name": "Cahya Mata Sarawak",
+        "file": "cahya-mata-sarawak.webp",
+        "width": 286,
+        "height": 160
+    },
+    {
+        "name": "Borouge",
+        "file": "borouge.webp",
+        "width": 150,
+        "height": 67
+    },
+    {
+        "name": "Vena Energy",
+        "file": "vena-energy.webp",
+        "width": 142,
+        "height": 55
+    },
+    {
+        "name": "Construct Digital",
+        "file": "construct-digital.webp",
+        "width": 132,
+        "height": 57
+    },
+    {
+        "name": "Prologis",
+        "file": "prologis.webp",
+        "width": 135,
+        "height": 74
+    },
+    {
+        "name": "Tubacex",
+        "file": "tubacex.webp",
+        "width": 44,
+        "height": 65
+    },
+    {
+        "name": "Promark Strategies",
+        "file": "promark-strategies.webp",
+        "width": 136,
+        "height": 58
+    },
+    {
+        "name": "TGC Asia",
+        "file": "tgc-asia.webp",
+        "width": 345,
+        "height": 82
+    },
+    {
+        "name": "Lumine",
+        "file": "lumine.webp",
+        "width": 351,
+        "height": 66
+    },
+    {
+        "name": "NXP",
+        "file": "nxp.webp",
+        "width": 284,
+        "height": 108
+    },
+    {
+        "name": "Infineon",
+        "file": "infineon.webp",
+        "width": 100,
+        "height": 45
+    },
+    {
+        "name": "XWP",
+        "file": "xwp.webp",
+        "width": 254,
+        "height": 78
+    },
+    {
+        "name": "ResMed",
+        "file": "resmed.webp",
+        "width": 89,
+        "height": 64
+    },
+    {
+        "name": "Oatside",
+        "file": "oatside.webp",
+        "width": 400,
+        "height": 76
+    },
+    {
+        "name": "Tektronix",
+        "file": "tektronix.webp",
+        "width": 148,
+        "height": 36
+    },
+    {
+        "name": "Yum!",
+        "file": "yum.webp",
+        "width": 90,
+        "height": 75
+    },
+    {
+        "name": "Sompo",
+        "file": "sompo.webp",
+        "width": 400,
+        "height": 98
+    },
+    {
+        "name": "Milestone",
+        "file": "milestone.webp",
+        "width": 184,
+        "height": 160
+    },
+    {
+        "name": "Valrhona",
+        "file": "valrhona.webp",
+        "width": 198,
+        "height": 88
+    },
+    {
+        "name": "Splunk",
+        "file": "splunk.webp",
+        "width": 162,
+        "height": 160
+    },
+    {
+        "name": "PMG Group",
+        "file": "pmg-group.webp",
+        "width": 149,
+        "height": 160
+    },
+    {
+        "name": "NHL Stenden",
+        "file": "nhl-stenden.webp",
+        "width": 205,
+        "height": 160
+    },
+    {
+        "name": "Panorama Education",
+        "file": "panorama-education.webp",
+        "width": 282,
+        "height": 160
+    },
+    {
+        "name": "Universal Robots",
+        "file": "universal-robots.webp",
+        "width": 199,
+        "height": 39
+    },
+    {
+        "name": "CRIC",
+        "file": "cric.webp",
+        "width": 88,
+        "height": 120
+    },
+    {
+        "name": "The Events Artery",
+        "file": "the-events-artery.webp",
+        "width": 202,
+        "height": 160
+    },
+    {
+        "name": "Grand Tag",
+        "file": "grand-tag.webp",
+        "width": 160,
+        "height": 160
+    },
+    {
+        "name": "Manitou Group",
+        "file": "manitou-group.webp",
+        "width": 400,
+        "height": 107
+    },
+    {
+        "name": "JTA Co-operative Credit Union",
+        "file": "jta-co-operative-credit-union.webp",
+        "width": 144,
+        "height": 145
+    },
+    {
+        "name": "ITC Limited",
+        "file": "itc-limited.webp",
+        "width": 286,
+        "height": 160
+    },
+    {
+        "name": "Humanica",
+        "file": "humanica.webp",
+        "width": 189,
+        "height": 87
+    },
+    {
+        "name": "Euronet",
+        "file": "euronet.webp",
+        "width": 245,
+        "height": 160
+    },
+    {
+        "name": "Hikvision",
+        "file": "hikvision.webp",
+        "width": 376,
+        "height": 66
+    },
+    {
+        "name": "Behring Co.",
+        "file": "behring-co.webp",
+        "width": 200,
+        "height": 80
+    },
+    {
+        "name": "Boston Consulting Group",
+        "file": "boston-consulting-group.webp",
+        "width": 400,
+        "height": 133
+    },
+    {
+        "name": "ExxonMobil",
+        "file": "exxonmobil.webp",
+        "width": 150,
+        "height": 28
+    },
+    {
+        "name": "Anant",
+        "file": "anant.webp",
+        "width": 152,
+        "height": 160
+    },
+    {
+        "name": "FWD Insurance",
+        "file": "fwd-insurance.webp",
+        "width": 322,
+        "height": 160
+    },
+    {
+        "name": "Novotech",
+        "file": "novotech.webp",
+        "width": 306,
+        "height": 160
+    },
+    {
+        "name": "Ferring",
+        "file": "ferring.webp",
+        "width": 160,
+        "height": 160
+    },
+    {
+        "name": "Tessera Group",
+        "file": "tessera-group.webp",
+        "width": 351,
+        "height": 95
+    },
+    {
+        "name": "Atradius",
+        "file": "atradius.webp",
+        "width": 158,
+        "height": 142
+    },
+    {
+        "name": "Alma Lasers",
+        "file": "alma-lasers.webp",
+        "width": 400,
+        "height": 159
+    },
+    {
+        "name": "Clariant",
+        "file": "clariant.webp",
+        "width": 400,
+        "height": 101
+    },
+    {
+        "name": "Cocobella",
+        "file": "cocobella.webp",
+        "width": 239,
+        "height": 160
+    },
+    {
+        "name": "Vossloh",
+        "file": "vossloh.webp",
+        "width": 145,
+        "height": 35
+    },
+    {
+        "name": "Eyebenefit",
+        "file": "eyebenefit.webp",
+        "width": 128,
+        "height": 160
+    },
+    {
+        "name": "IDEXX Laboratories",
+        "file": "idexx-laboratories.webp",
+        "width": 400,
+        "height": 119
+    },
+    {
+        "name": "Poparc",
+        "file": "poparc.webp",
+        "width": 81,
+        "height": 75
+    },
+    {
+        "name": "Atalian Global Services",
+        "file": "atalian-global-services.webp",
+        "width": 120,
+        "height": 60
+    },
+    {
+        "name": "Indra",
+        "file": "indra.webp",
+        "width": 400,
+        "height": 129
+    },
+    {
+        "name": "CGS",
+        "file": "cgs.webp",
+        "width": 150,
+        "height": 56
+    },
+    {
+        "name": "KAPX",
+        "file": "kapx.webp",
+        "width": 400,
+        "height": 93
+    },
+    {
+        "name": "Funding Societies",
+        "file": "funding-societies.webp",
+        "width": 264,
+        "height": 89
+    },
+    {
+        "name": "Dextra",
+        "file": "dextra.webp",
+        "width": 150,
+        "height": 40
+    },
+    {
+        "name": "Linxens",
+        "file": "linxens.webp",
+        "width": 242,
+        "height": 146
+    },
+    {
+        "name": "Jotun",
+        "file": "jotun.webp",
+        "width": 150,
+        "height": 62
+    },
+    {
+        "name": "Namnueng Travel",
+        "file": "namnueng-travel.webp",
+        "width": 160,
+        "height": 160
+    },
+    {
+        "name": "Agorize",
+        "file": "agorize.webp",
+        "width": 383,
+        "height": 99
+    },
+    {
+        "name": "AGS",
+        "file": "ags.webp",
+        "width": 106,
+        "height": 75
+    },
+    {
+        "name": "Rijk Zwaan",
+        "file": "rijk-zwaan.webp",
+        "width": 176,
+        "height": 160
+    },
+    {
+        "name": "RSA",
+        "file": "rsa.webp",
+        "width": 103,
+        "height": 52
+    },
+    {
+        "name": "Moleac",
+        "file": "moleac.webp",
+        "width": 200,
+        "height": 130
+    },
+    {
+        "name": "Kaspersky",
+        "file": "kaspersky.webp",
+        "width": 400,
+        "height": 77
+    },
+    {
+        "name": "Sunbelt Asia",
+        "file": "sunbelt-asia.webp",
+        "width": 142,
+        "height": 38
+    },
+    {
+        "name": "Radio Holland",
+        "file": "radio-holland.webp",
+        "width": 400,
+        "height": 97
+    },
+    {
+        "name": "Winoa",
+        "file": "winoa.webp",
+        "width": 300,
+        "height": 130
+    },
+    {
+        "name": "Schwabe",
+        "file": "schwabe.webp",
+        "width": 130,
+        "height": 148
+    },
+    {
+        "name": "Inter System",
+        "file": "inter-system.webp",
+        "width": 192,
+        "height": 82
+    },
+    {
+        "name": "Chargebee",
+        "file": "chargebee.webp",
+        "width": 400,
+        "height": 54
+    },
+    {
+        "name": "Glaukos",
+        "file": "glaukos.webp",
+        "width": 400,
+        "height": 105
+    },
+    {
+        "name": "Seraya Partners",
+        "file": "seraya-partners.webp",
+        "width": 200,
+        "height": 82
+    },
+    {
+        "name": "Stack Infrastructure",
+        "file": "stack-infrastructure.webp",
+        "width": 200,
+        "height": 66
+    },
+    {
+        "name": "Stryker",
+        "file": "stryker.webp",
+        "width": 400,
+        "height": 101
+    },
+    {
+        "name": "Artivion",
+        "file": "artivion.webp",
+        "width": 262,
+        "height": 160
+    },
+    {
+        "name": "JERA Global Markets",
+        "file": "jera-global-markets.webp",
+        "width": 187,
+        "height": 98
+    },
+    {
+        "name": "Bromsgrove International School",
+        "file": "bromsgrove-international-school.webp",
+        "width": 174,
+        "height": 160
+    },
+    {
+        "name": "InterSystems",
+        "file": "intersystems.webp",
+        "width": 400,
+        "height": 107
+    },
+    {
+        "name": "Grainger",
+        "file": "grainger.webp",
+        "width": 260,
+        "height": 60
+    },
+    {
+        "name": "GSK",
+        "file": "gsk.webp",
+        "width": 189,
+        "height": 59
+    },
+    {
+        "name": "WDHB",
+        "file": "wdhb.webp",
+        "width": 335,
+        "height": 120
+    },
+    {
+        "name": "Chab Events",
+        "file": "chab-events.webp",
+        "width": 262,
+        "height": 160
+    },
+    {
+        "name": "Pilz",
+        "file": "pilz.webp",
+        "width": 353,
+        "height": 160
+    },
+    {
+        "name": "IDEMIA",
+        "file": "idemia.webp",
+        "width": 400,
+        "height": 100
+    },
+    {
+        "name": "NMT Marketing",
+        "file": "nmt-marketing.webp",
+        "width": 123,
+        "height": 75
+    },
+    {
+        "name": "Zebra",
+        "file": "zebra.webp",
+        "width": 136,
+        "height": 60
+    },
+    {
+        "name": "Dräger",
+        "file": "dr-ager.webp",
+        "width": 332,
+        "height": 129
+    },
+    {
+        "name": "Griffith Foods",
+        "file": "griffith-foods.webp",
+        "width": 289,
+        "height": 95
+    },
+    {
+        "name": "SiteMinder",
+        "file": "siteminder.webp",
+        "width": 275,
+        "height": 48
+    },
+    {
+        "name": "Merck",
+        "file": "merck.webp",
+        "width": 320,
+        "height": 160
+    },
+    {
+        "name": "Xylem",
+        "file": "xylem.webp",
+        "width": 336,
+        "height": 130
+    },
+    {
+        "name": "Brunel",
+        "file": "brunel.webp",
+        "width": 400,
+        "height": 101
+    },
+    {
+        "name": "EPI-USE",
+        "file": "epi-use.webp",
+        "width": 400,
+        "height": 104
+    },
+    {
+        "name": "Fitness 24 Seven",
+        "file": "fitness-24-seven.webp",
+        "width": 117,
+        "height": 103
+    },
+    {
+        "name": "Gulf Marine",
+        "file": "gulf-marine.webp",
+        "width": 126,
+        "height": 160
+    },
+    {
+        "name": "Collinson",
+        "file": "collinson.webp",
+        "width": 400,
+        "height": 88
+    },
+    {
+        "name": "Alstom",
+        "file": "alstom.webp",
+        "width": 400,
+        "height": 78
+    },
+    {
+        "name": "Wind Mobility",
+        "file": "wind-mobility.webp",
+        "width": 161,
+        "height": 130
+    },
+    {
+        "name": "Urschel",
+        "file": "urschel.webp",
+        "width": 368,
+        "height": 90
+    },
+    {
+        "name": "Telin",
+        "file": "telin.webp",
+        "width": 299,
+        "height": 135
+    },
+    {
+        "name": "iFLY",
+        "file": "ifly.webp",
+        "width": 400,
+        "height": 92
+    },
+    {
+        "name": "Reckitt",
+        "file": "reckitt.webp",
+        "width": 310,
+        "height": 160
+    },
+    {
+        "name": "Riviera",
+        "file": "riviera.webp",
+        "width": 400,
+        "height": 127
+    },
+    {
+        "name": "Nipro",
+        "file": "nipro.webp",
+        "width": 400,
+        "height": 107
+    },
+    {
+        "name": "OUE REIT",
+        "file": "oue-reit.webp",
+        "width": 400,
+        "height": 78
+    },
+    {
+        "name": "MindChamps",
+        "file": "mindchamps.webp",
+        "width": 400,
+        "height": 88
+    },
+    {
+        "name": "Ministry of Fish",
+        "file": "ministry-of-fish.webp",
+        "width": 173,
+        "height": 160
+    },
+    {
+        "name": "Central National",
+        "file": "central-national.webp",
+        "width": 400,
+        "height": 81
+    },
+    {
+        "name": "UTI Investments",
+        "file": "uti-investments.webp",
+        "width": 339,
+        "height": 118
+    },
+    {
+        "name": "Avaloq",
+        "file": "avaloq.webp",
+        "width": 400,
+        "height": 105
+    },
+    {
+        "name": "Davines",
+        "file": "davines.webp",
+        "width": 400,
+        "height": 130
+    },
+    {
+        "name": "Gerstel",
+        "file": "gerstel.webp",
+        "width": 400,
+        "height": 155
+    },
+    {
+        "name": "Knauf",
+        "file": "knauf.webp",
+        "width": 316,
+        "height": 160
+    },
+    {
+        "name": "Regal Rexnord",
+        "file": "regal-rexnord.webp",
+        "width": 195,
+        "height": 96
+    },
+    {
+        "name": "GoGlobal",
+        "file": "goglobal.webp",
+        "width": 400,
+        "height": 78
+    },
+    {
+        "name": "Fleek",
+        "file": "fleek.webp",
+        "width": 262,
+        "height": 66
+    },
+    {
+        "name": "EPOS",
+        "file": "epos.webp",
+        "width": 173,
+        "height": 51
+    },
+    {
+        "name": "Appman",
+        "file": "appman.webp",
+        "width": 157,
+        "height": 160
+    },
+    {
+        "name": "Ivory",
+        "file": "ivory.webp",
+        "width": 361,
+        "height": 139
+    },
+    {
+        "name": "Sri Trang Gloves",
+        "file": "sri-trang-gloves.webp",
+        "width": 175,
+        "height": 160
+    },
+    {
+        "name": "Roland",
+        "file": "roland.webp",
+        "width": 223,
+        "height": 35
+    },
+    {
+        "name": "Red Planet",
+        "file": "red-planet.webp",
+        "width": 165,
+        "height": 97
+    },
+    {
+        "name": "Perkins",
+        "file": "perkins.webp",
+        "width": 340,
+        "height": 60
+    },
+    {
+        "name": "Muslim Delights Catering",
+        "file": "muslim-delights-catering.webp",
+        "width": 167,
+        "height": 45
+    },
+    {
+        "name": "Innovations Group",
+        "file": "innovations-group.webp",
+        "width": 315,
+        "height": 129
+    },
+    {
+        "name": "Haulotte",
+        "file": "haulotte.webp",
+        "width": 400,
+        "height": 60
+    },
+    {
+        "name": "Grundfos",
+        "file": "grundfos.webp",
+        "width": 371,
+        "height": 136
+    },
+    {
+        "name": "GIC",
+        "file": "gic.webp",
+        "width": 319,
+        "height": 158
+    },
+    {
+        "name": "Varonis",
+        "file": "varonis.webp",
+        "width": 400,
+        "height": 67
+    },
+    {
+        "name": "Mari Tour Thailand",
+        "file": "mari-tour-thailand.webp",
+        "width": 192,
+        "height": 160
+    },
+    {
+        "name": "Hase",
+        "file": "hase.webp",
+        "width": 200,
+        "height": 82
+    },
+    {
+        "name": "Gerflor",
+        "file": "gerflor.webp",
+        "width": 391,
+        "height": 129
+    },
+    {
+        "name": "Fresh Consulting",
+        "file": "fresh-consulting.webp",
+        "width": 400,
+        "height": 86
+    },
+    {
+        "name": "Roche",
+        "file": "roche.webp",
+        "width": 308,
+        "height": 160
+    },
+    {
+        "name": "Exter",
+        "file": "exter.webp",
+        "width": 232,
+        "height": 136
+    },
+    {
+        "name": "EXO Travel",
+        "file": "exo-travel.webp",
+        "width": 146,
+        "height": 82
+    },
+    {
+        "name": "East Ventures",
+        "file": "east-ventures.webp",
+        "width": 400,
+        "height": 70
+    },
+    {
+        "name": "Easia Travel",
+        "file": "easia-travel.webp",
+        "width": 400,
+        "height": 113
+    },
+    {
+        "name": "Connexus Global",
+        "file": "connexus-global.webp",
+        "width": 200,
+        "height": 130
+    },
+    {
+        "name": "Cargotec",
+        "file": "cargotec.webp",
+        "width": 400,
+        "height": 77
+    },
+    {
+        "name": "BRED IT Thailand",
+        "file": "bred-it-thailand.webp",
+        "width": 128,
+        "height": 160
+    },
+    {
+        "name": "Maersk",
+        "file": "maersk.webp",
+        "width": 275,
+        "height": 62
+    },
+    {
+        "name": "BlueScope",
+        "file": "bluescope.webp",
+        "width": 261,
+        "height": 160
+    },
+    {
+        "name": "BD",
+        "file": "bd.webp",
+        "width": 400,
+        "height": 154
+    },
+    {
+        "name": "BayWa r.e.",
+        "file": "baywa-r-e.webp",
+        "width": 400,
+        "height": 98
+    },
+    {
+        "name": "Autodesk",
+        "file": "autodesk.webp",
+        "width": 284,
+        "height": 160
+    },
+    {
+        "name": "Atlassian",
+        "file": "atlassian.webp",
+        "width": 400,
+        "height": 50
+    },
+    {
+        "name": "Air Liquide",
+        "file": "air-liquide.webp",
+        "width": 400,
+        "height": 77
+    },
+    {
+        "name": "Ageas",
+        "file": "ageas.webp",
+        "width": 156,
+        "height": 160
+    },
+    {
+        "name": "Accolade",
+        "file": "accolade.webp",
+        "width": 400,
+        "height": 134
+    },
+    {
+        "name": "Australia Awards",
+        "file": "australia-awards.webp",
+        "width": 230,
+        "height": 160
+    },
+    {
+        "name": "Okaya",
+        "file": "okaya.webp",
+        "width": 161,
+        "height": 160
+    },
+    {
+        "name": "AFRY",
+        "file": "afry.webp",
+        "width": 400,
+        "height": 143
+    },
+    {
+        "name": "Schindler",
+        "file": "schindler.webp",
+        "width": 186,
+        "height": 160
+    },
+    {
+        "name": "MTP Services",
+        "file": "mtp-services.webp",
+        "width": 400,
+        "height": 66
+    },
+    {
+        "name": "Red Hat",
+        "file": "red-hat.webp",
+        "width": 400,
+        "height": 96
+    },
+    {
+        "name": "UD Trucks",
+        "file": "ud-trucks.webp",
+        "width": 201,
+        "height": 160
+    }
+]

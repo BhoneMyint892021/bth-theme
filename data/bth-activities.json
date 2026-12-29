@@ -1,0 +1,1008 @@
+{
+ "source": "Team Building BKK Price Table 2026 (With Logo), tabs 3, 4, 5, 12, 14 — extracted 19 Oct 2026",
+ "currency": "THB per person",
+ "categories": [
+  {
+   "slug": "amazing-race",
+   "title": "Amazing Race"
+  },
+  {
+   "slug": "scavenger-hunt",
+   "title": "Scavenger Hunt"
+  },
+  {
+   "slug": "detective-hunt",
+   "title": "Detective Hunt"
+  },
+  {
+   "slug": "escape-rooms",
+   "title": "Escape Room"
+  },
+  {
+   "slug": "night-hunts",
+   "title": "Night Hunts",
+   "also_lists": [
+    "night-trail",
+    "night-food-tuk-tuk"
+   ]
+  },
+  {
+   "slug": "gps-hunt",
+   "title": "GPS Hunt",
+   "note": "details pending from Ben"
+  }
+ ],
+ "activities": [
+  {
+   "slug": "ultimate-trail",
+   "category": "amazing-race",
+   "title": "Ultimate Trail",
+   "video": "-jp0zZsLK-I",
+   "versions": [
+    {
+     "sheet_name": "Amazing Adventure - Ultimate Trail",
+     "duration": "Approx. 4 hours",
+     "area": "Klong Toey Bang Kachao",
+     "tiers": [
+      {
+       "group": "10–20",
+       "price_thb": 3000
+      },
+      {
+       "group": "21–50",
+       "price_thb": 2750
+      },
+      {
+       "group": "51–100",
+       "price_thb": 2500
+      },
+      {
+       "group": "101–200",
+       "price_thb": 2300
+      }
+     ],
+     "description_from_sheet": "The ultimate trails has been designed for corporates team building event or for those who seek to make the most out of their amazing adventure experience With our best challenges and routes, board for a full day of fun activities, with lunch included, to strengthen your team cohesion and send an ultimate fun day with your colleagues!",
+     "remarks_from_sheet": "- Wear sporty comfortable clothes and shoes - Initial Meeting point can be at your Hotel/Office - Bottled Water will be provided during the race",
+     "label": "Full day"
+    }
+   ],
+   "pending": false
+  },
+  {
+   "slug": "hybrid-ultimate-trail",
+   "category": "amazing-race",
+   "title": "Hybrid Ultimate Trail",
+   "video": "eELZ9DwlyAo",
+   "versions": [
+    {
+     "sheet_name": "Amazing Adventure - Hybrid Ultimate Trail",
+     "duration": "Approx. 4 hours",
+     "area": "Klong Toey Bang Kachao",
+     "tiers": [
+      {
+       "group": "10–20",
+       "price_thb": 3200
+      },
+      {
+       "group": "21–50",
+       "price_thb": 2950
+      },
+      {
+       "group": "51–100",
+       "price_thb": 2700
+      },
+      {
+       "group": "101–200",
+       "price_thb": 2500
+      }
+     ],
+     "description_from_sheet": "Ultimate Trail Hybrid: The Best of Both Worlds! Experience the thrill of our bestselling Amazing Race challenges, now with a twist! The first part is packed with exciting outdoor adventures, but we’ve moved the second half indoors. Perfect for those who prefer to stay cool and dry, avoiding the heat and any chance of rain. Enjoy all the fun without the worry! With our best challenges and routes, board for a full day of fun activities, with lunch included, to strengthen your team cohesion and send an ultimate fun day with your colleagues!",
+     "remarks_from_sheet": "- Wear sporty comfortable clothes and shoes - Bottled Water will be provided during the race - You will need a smartphone for this event",
+     "label": "Full day"
+    }
+   ],
+   "pending": false
+  },
+  {
+   "slug": "gastro-trail",
+   "category": "amazing-race",
+   "title": "Gastro Trail",
+   "video": "GYd5cqJCxxs",
+   "versions": [
+    {
+     "sheet_name": "Amazing Adventure - Gastro Trail",
+     "duration": "Approx. 4 hours",
+     "area": "Klong Toey",
+     "tiers": [
+      {
+       "group": "10–20",
+       "price_thb": 2500
+      },
+      {
+       "group": "21–50",
+       "price_thb": 2300
+      },
+      {
+       "group": "51–100",
+       "price_thb": 2000
+      },
+      {
+       "group": "101–200",
+       "price_thb": 1700
+      }
+     ],
+     "description_from_sheet": "Discover the wonders of the Thai gastronomy through fun food-related challenges during the best tour in Bangkok! Select and buy ingredients in a giant local market Take part in our fun blind fold food testing challenge and learn how to order your favorite dishes in Thai",
+     "remarks_from_sheet": "- Wear sporty comfortable clothes and shoes - Initial Meeting point can be at your Hotel/Office - Bottled Water will be provided during the race",
+     "label": "Half day"
+    }
+   ],
+   "pending": false
+  },
+  {
+   "slug": "cultural-trail",
+   "category": "amazing-race",
+   "title": "Cultural Trail",
+   "video": "Lhcu7dxAXB8",
+   "versions": [
+    {
+     "sheet_name": "Amazing Adventure - Cultural Trail",
+     "duration": "Approx. 3.5 hours",
+     "area": "Ratchathewi - Golden Mount",
+     "tiers": [
+      {
+       "group": "10–20",
+       "price_thb": 2500
+      },
+      {
+       "group": "21–50",
+       "price_thb": 2300
+      },
+      {
+       "group": "51–100",
+       "price_thb": 2000
+      }
+     ],
+     "description_from_sheet": "Get out of the classic tourist factories Discover the real local life Interact with locals and learn Thai culture from locals in a fun atmosphere",
+     "remarks_from_sheet": "- Wear sporty comfortable clothes and shoes - Initial Meeting point can be at your Hotel/Office - Bottled Water will be provided during the race",
+     "label": "Half day"
+    }
+   ],
+   "pending": false
+  },
+  {
+   "slug": "sport-trail",
+   "category": "amazing-race",
+   "title": "Sport Trail",
+   "video": "weA0KLe6C7k",
+   "versions": [
+    {
+     "sheet_name": "Amazing Adventure - Sport Trail",
+     "duration": "Approx. 4 hours",
+     "area": "Bang Kachao",
+     "tiers": [
+      {
+       "group": "10–20",
+       "price_thb": 3000
+      },
+      {
+       "group": "21–50",
+       "price_thb": 2750
+      },
+      {
+       "group": "51–100",
+       "price_thb": 2500
+      },
+      {
+       "group": "101–200",
+       "price_thb": 2250
+      }
+     ],
+     "description_from_sheet": "Looking for a fun way to spend your energy during a fun day and challenge your friends, family or colleagues at the most Famous Thai sports? Come and test your sport skills at petanque, Thai boxing, Thai dancing, ”Taklaw” and much more during this sportive cultural one-life time experience!",
+     "remarks_from_sheet": "- Wear sporty comfortable clothes and shoes - Initial Meeting point can be at your Hotel/Office - Bottled Water will be provided during the race",
+     "label": "Half day"
+    }
+   ],
+   "pending": false
+  },
+  {
+   "slug": "chao-phraya-boat-race",
+   "category": "amazing-race",
+   "title": "Chao Phraya Boat Race",
+   "video": "l5a_NUx5MRA",
+   "versions": [
+    {
+     "sheet_name": "Bangkok Boat Race (Chao Praya Trail)",
+     "duration": "Approx. 3 hours",
+     "area": "Chao Praya River",
+     "tiers": [
+      {
+       "group": "10–20",
+       "price_thb": 3000
+      },
+      {
+       "group": "21–30",
+       "price_thb": 2750
+      },
+      {
+       "group": "31–40",
+       "price_thb": 2500
+      }
+     ],
+     "description_from_sheet": "",
+     "remarks_from_sheet": "- Wear sporty comfortable clothes and shoes - Initial Meeting point can be at your Hotel/Office - Bottled Water will be provided during the race - Life Jackets will be provided",
+     "label": "Chao Phraya"
+    }
+   ],
+   "pending": false
+  },
+  {
+   "slug": "canal-boat-race",
+   "category": "amazing-race",
+   "title": "Canal Boat Race",
+   "video": "z0Ce9C_8Z6k",
+   "versions": [
+    {
+     "sheet_name": "Bangkok Boat Race (Canal Trail)",
+     "duration": "Approx. 4 hours",
+     "area": "Wat Krachom Thong",
+     "tiers": [
+      {
+       "group": "10–14",
+       "price_thb": 3300
+      },
+      {
+       "group": "15–20",
+       "price_thb": 3000
+      },
+      {
+       "group": "21–28",
+       "price_thb": 2800
+      }
+     ],
+     "description_from_sheet": "",
+     "remarks_from_sheet": "- Wear sporty comfortable clothes and shoes - Initial Meeting point can be at your Hotel/Office - Bottled Water will be provided during the race - Life Jackets will be provided",
+     "label": "Canals"
+    }
+   ],
+   "pending": false
+  },
+  {
+   "slug": "custom-amazing-race",
+   "category": "amazing-race",
+   "title": "Custom Amazing Race",
+   "versions": [
+    {
+     "sheet_name": "Amazing Adventure - Customized Experience",
+     "duration": "Half Day (3-4 Hours)",
+     "area": "N/A",
+     "tiers": [
+      {
+       "group": "10–20",
+       "price_thb": 5000
+      },
+      {
+       "group": "21–50",
+       "price_thb": 4500
+      },
+      {
+       "group": "51–100",
+       "price_thb": 4000
+      },
+      {
+       "group": "101–200",
+       "price_thb": 3500
+      },
+      {
+       "group": "201–500",
+       "price_thb": 3000
+      }
+     ],
+     "description_from_sheet": "Create your own unforgettable adventure with a fully personalized experience designed to suit your group's unique interests. From cultural explorations to culinary tours or bespoke team-building activities, we tailor every aspect to ensure your group’s needs are met. Perfect for those looking for a one-of-a-kind experience that combines team-building, fun, and exploration.",
+     "remarks_from_sheet": "- Wear sporty comfortable clothes and shoes - Initial Meeting point can be at your Hotel/Office - Bottled Water will be provided during the race",
+     "label": "Custom"
+    }
+   ],
+   "pending": false
+  },
+  {
+   "slug": "kids-amazing-race",
+   "category": "amazing-race",
+   "title": "Kids Amazing Race",
+   "video": "j_n3zLKhxxI",
+   "versions": [],
+   "pending": true
+  },
+  {
+   "slug": "klong-toey-scavenger-hunt",
+   "category": "scavenger-hunt",
+   "title": "Klong Toey Scavenger Hunt",
+   "video": "Hqpuh6XezR0",
+   "versions": [
+    {
+     "sheet_name": "Amazing Adventure - Scavenger Hunt (Compact Version - Klong Toey Area)",
+     "duration": "Approx. 1 hour",
+     "area": "Klong Toey",
+     "tiers": [
+      {
+       "group": "10–20",
+       "price_thb": 990
+      },
+      {
+       "group": "21–50",
+       "price_thb": 890
+      },
+      {
+       "group": "51–100",
+       "price_thb": 820
+      },
+      {
+       "group": "101–200",
+       "price_thb": 780
+      }
+     ],
+     "description_from_sheet": "Quick & Fun Bangkok Market Adventure! Perfect for teams on a tight schedule or budget, this compact scavenger hunt focuses on the vibrant Khlong Toei Market! One Exciting Location: Dive into 15 engaging challenges that showcase the local culture, food, and lifestyle. Team Bonding: Collaborate and strategize with your colleagues in a fun, dynamic environment. This bite-sized adventure packs a punch, giving you a taste of Bangkok’s charm without taking up much time!",
+     "remarks_from_sheet": "- Wear sporty comfortable clothes and shoes - Bottled Water will be provided during the race - You will need a smartphone for this event",
+     "label": "Compact"
+    },
+    {
+     "sheet_name": "Amazing Adventure - Scavenger Hunt (Intermediate version - Klong Toey Area)",
+     "duration": "Approx. 1.5–2 hours",
+     "area": "Klong Toey",
+     "tiers": [
+      {
+       "group": "10–20",
+       "price_thb": 1290
+      },
+      {
+       "group": "21–50",
+       "price_thb": 1190
+      },
+      {
+       "group": "51–100",
+       "price_thb": 990
+      },
+      {
+       "group": "101–200",
+       "price_thb": 880
+      }
+     ],
+     "description_from_sheet": "Explore Bangkok in Two Thrilling Acts! Experience the city's vibrant culture and local life with this dynamic two-area scavenger hunt! Bustling Market Adventure: Begin at the lively Khlong Toei Market, where your team will dive into 15 engaging challenges that highlight the local culture and market life. Local Temple and Community: Hop on a tuk-tuk and head to a picturesque riverside temple in a genuine local neighborhood. Complete another 15 challenges that immerse you in authentic Thai life. This streamlined adventure is perfect for teams with limited time or budget, offering a fun and culturally rich experience without the need for additional travel. Get ready for a memorable day of teamwork and exploration!",
+     "remarks_from_sheet": "- Wear sporty comfortable clothes and shoes - Bottled Water will be provided during the race - You will need a smartphone for this event",
+     "label": "Intermediate"
+    },
+    {
+     "sheet_name": "Amazing Adventure - Scavenger Hunt (Complete Version - Klong Toey Area)",
+     "duration": "Approx. 2.5 hours",
+     "area": "Klong Toey",
+     "tiers": [
+      {
+       "group": "10–20",
+       "price_thb": 1500
+      },
+      {
+       "group": "21–50",
+       "price_thb": 1300
+      },
+      {
+       "group": "51–100",
+       "price_thb": 1100
+      },
+      {
+       "group": "101–200",
+       "price_thb": 900
+      }
+     ],
+     "description_from_sheet": "Experience Bangkok in Three Exciting Acts! Dive into an adventure that unfolds across three distinct areas of the city! Vibrant Market Challenge: Start at the bustling Khlong Toei Market, where your team will tackle 15 fun and quirky challenges that bring you up close with local culture. Local Life Exploration: Hop on a tuk-tuk to a charming riverside temple in a genuine local neighborhood. Complete another 15 challenges that immerse you in authentic Thai life. Serene Botanical Garden Finale: End your journey at Bangkok's lush green lung, a beautiful botanical garden. Here, the challenges are all about nature and creativity, offering a refreshing contrast to the city buzz. Compete, collaborate, and celebrate as a team in this unforgettable, hybrid scavenger hunt!",
+     "remarks_from_sheet": "- Wear sporty comfortable clothes and shoes - Bottled Water will be provided during the race - You will need a smartphone for this event",
+     "label": "Complete"
+    }
+   ],
+   "pending": false
+  },
+  {
+   "slug": "chinatown-scavenger-hunt",
+   "category": "scavenger-hunt",
+   "title": "Chinatown Scavenger Hunt",
+   "video": "ue5dayR6Wpw",
+   "versions": [
+    {
+     "sheet_name": "Amazing Adventure - Scavenger Hunt (Compact Version - China Town Area)",
+     "duration": "Approx. 1 hour",
+     "area": "China Town",
+     "tiers": [
+      {
+       "group": "10–20",
+       "price_thb": 990
+      },
+      {
+       "group": "21–50",
+       "price_thb": 850
+      },
+      {
+       "group": "51–100",
+       "price_thb": 799
+      }
+     ],
+     "description_from_sheet": "Bangkok Scavenger Hunt: Culture, Cuisine, and Competition Embark on an exciting team-building adventure through Bangkok’s iconic landmarks. Start at Mongkon Kamalawat Temple (Wat Leng Noei Yi), where teams will complete a series of challenges amidst the temple’s intricate architecture and tranquil courtyard. Next, head to Chinatown in Yaowarat, a lively district famous for its street food and traditional Chinese businesses. Here, teams will face more challenges, racing through neon-lit streets to complete tasks that highlight Bangkok's vibrant culture and cuisine. The first team to finish all challenges wins, making this hunt a perfect blend of teamwork, fun, and unforgettable experiences!",
+     "remarks_from_sheet": "- Wear sporty comfortable clothes and shoes - Bottled Water will be provided during the race - You will need a smartphone for this event",
+     "label": "Compact"
+    },
+    {
+     "sheet_name": "Amazing Adventure - Scavenger Hunt (Intermediate version - China Town Area)",
+     "duration": "Approx. 1.5–2 hours",
+     "area": "China Town",
+     "tiers": [
+      {
+       "group": "10–20",
+       "price_thb": 1290
+      },
+      {
+       "group": "21–50",
+       "price_thb": 1190
+      },
+      {
+       "group": "51–100",
+       "price_thb": 990
+      }
+     ],
+     "description_from_sheet": "Bangkok Scavenger Hunt: Culture, Cuisine, and Competition Get ready for an exciting team-building adventure through Bangkok! Your team will race through three iconic locations, completing challenges at each stop. The first team to finish wins! Start at Hua Lamphong Railway Station, a cultural landmark with grand European-style architecture. Complete challenges while exploring this key transportation hub. Next, head to Mongkon Kamalawat Temple (Wat Leng Noei Yi), the largest Chinese Buddhist temple in Bangkok, where teams will face challenges amidst its stunning architecture and peaceful courtyard. Finish in Chinatown (Yaowarat), a vibrant food and shopping district. Teams will tackle final challenges while sampling delicious street food in this neon-lit culinary paradise. Compete, discover, and race to the finish in this unforgettable Bangkok adventure!",
+     "remarks_from_sheet": "- Wear sporty comfortable clothes and shoes - Bottled Water will be provided during the race - You will need a smartphone for this event",
+     "label": "Intermediate"
+    },
+    {
+     "sheet_name": "Amazing Adventure - Scavenger Hunt (Complete Version - China Town Area)",
+     "duration": "Approx. 2–2.5 hours",
+     "area": "China Town",
+     "tiers": [
+      {
+       "group": "10–20",
+       "price_thb": 1500
+      },
+      {
+       "group": "21–50",
+       "price_thb": 1300
+      },
+      {
+       "group": "51–100",
+       "price_thb": 1100
+      }
+     ],
+     "description_from_sheet": "Bangkok Team Challenge: A Race Through Culture and Cuisine Get ready for a fast-paced adventure through Bangkok! In this team-building hunt, your group will complete challenges at three iconic locations, racing to the finish. Kick off at Hua Lamphong MRT Station, where you’ll make your way to the historic Hua Lamphong Railway Station. It is a historic landmark where your team will tackle challenges related to its rich railway heritage. Next, visit Mongkon Kamalawat Temple (Wat Leng Noei Yi), exploring its stunning architecture and completing cultural tasks. End in Chinatown (Yaowarat), where you’ll finish with food challenges amid this vibrant culinary hotspot. A unique mix of history, culture, and cuisine. Who will win the race?",
+     "remarks_from_sheet": "- Wear sporty comfortable clothes and shoes - Bottled Water will be provided during the race - You will need a smartphone for this event",
+     "label": "Complete"
+    }
+   ],
+   "pending": false
+  },
+  {
+   "slug": "ancient-city-scavenger-hunt",
+   "category": "scavenger-hunt",
+   "title": "Ancient City Scavenger Hunt",
+   "video": "nul-hRBTGDs",
+   "versions": [
+    {
+     "sheet_name": "Amazing Adventure - Scavenger Hunt (Ancient City)",
+     "duration": "Approx. 2 hours (+ travel time)",
+     "area": "Samut Prakan Ancient City",
+     "tiers": [
+      {
+       "group": "10–20",
+       "price_thb": 3900
+      },
+      {
+       "group": "21–50",
+       "price_thb": 3700
+      },
+      {
+       "group": "51–100",
+       "price_thb": 3500
+      },
+      {
+       "group": "101–200",
+       "price_thb": 3400
+      }
+     ],
+     "description_from_sheet": "Step into a living museum and race through centuries of Thai history in this one-of-a-kind team building experience. Set in the majestic Ancient City, this cultural scavenger hunt challenges your team to solve clues, complete missions, and uncover hidden stories among replicas of Thailand’s most iconic temples, palaces, and monuments. A playful yet meaningful journey that blends collaboration, adventure, and cultural discovery — all in one unforgettable setting.",
+     "remarks_from_sheet": "- Wear sporty comfortable clothes and shoes - Bottled Water will be provided during the race - You will need a smartphone for this event",
+     "label": "Hunt only",
+     "video": "nul-hRBTGDs"
+    },
+    {
+     "sheet_name": "Amazing Adventure - Scavenger Hunt (Ancient City) & Cooking Class",
+     "duration": "Half Day (3-4 Hours)",
+     "area": "Samut Prakan Ancient City",
+     "tiers": [
+      {
+       "group": "10–20",
+       "price_thb": 5000
+      },
+      {
+       "group": "21–50",
+       "price_thb": 4900
+      },
+      {
+       "group": "51–100",
+       "price_thb": 4800
+      },
+      {
+       "group": "101–200",
+       "price_thb": 4700
+      }
+     ],
+     "description_from_sheet": "Step into a living museum and race through centuries of Thai history in this one-of-a-kind team building experience. Set in the majestic Ancient City, this cultural scavenger hunt challenges your team to solve clues, complete missions, and uncover hidden stories among replicas of Thailand’s most iconic temples, palaces, and monuments. A playful yet meaningful journey that blends collaboration, adventure, and cultural discovery — all in one unforgettable setting. Then follow traditional recipes or create a new dish that you are proud to call your own. You will present it to our Iron Chef and receive point accordingly",
+     "remarks_from_sheet": "- Wear sporty comfortable clothes and shoes - Bottled Water will be provided during the race - You will need a smartphone for this event",
+     "label": "+ Cooking class",
+     "video": "p9sOwHYI3Ng"
+    },
+    {
+     "sheet_name": "Amazing Adventure - Scavenger Hunt (Ancient City) & Lunch at Seaside",
+     "duration": "Half Day (3-4 Hours)",
+     "area": "Samut Prakan Ancient City",
+     "tiers": [
+      {
+       "group": "10–20",
+       "price_thb": 5000
+      },
+      {
+       "group": "21–50",
+       "price_thb": 4900
+      },
+      {
+       "group": "51–100",
+       "price_thb": 4800
+      },
+      {
+       "group": "101–200",
+       "price_thb": 4700
+      }
+     ],
+     "description_from_sheet": "Step into a living museum and race through centuries of Thai history in this one-of-a-kind team building experience. Set in the majestic Ancient City, this cultural scavenger hunt challenges your team to solve clues, complete missions, and uncover hidden stories among replicas of Thailand’s most iconic temples, palaces, and monuments. A playful yet meaningful journey that blends collaboration, adventure, and cultural discovery — all in one unforgettable setting. Enjoy a meal with a view of the sea.",
+     "remarks_from_sheet": "- Wear sporty comfortable clothes and shoes - Bottled Water will be provided during the race - You will need a smartphone for this event",
+     "label": "+ Seaside lunch",
+     "video": "-HNPLwPa4Vc"
+    },
+    {
+     "sheet_name": "Amazing Adventure - Scavenger Hunt (Ancient City) & Lunch at Seaside & Handcraft workshop",
+     "duration": "Full Day (4-5 hours)",
+     "area": "Samut Prakan Ancient City",
+     "tiers": [
+      {
+       "group": "10–20",
+       "price_thb": 6900
+      },
+      {
+       "group": "21–50",
+       "price_thb": 6800
+      },
+      {
+       "group": "51–100",
+       "price_thb": 6700
+      },
+      {
+       "group": "101–200",
+       "price_thb": 6500
+      }
+     ],
+     "description_from_sheet": "Step into a living museum and race through centuries of Thai history in this one-of-a-kind team building experience. Set in the majestic Ancient City, this cultural scavenger hunt challenges your team to solve clues, complete missions, and uncover hidden stories among replicas of Thailand’s most iconic temples, palaces, and monuments. A playful yet meaningful journey that blends collaboration, adventure, and cultural discovery — all in one unforgettable setting. Enjoy a meal with a view of the sea. Then rest with canvas bag painting, necklace and bracelet making or plant pot painting",
+     "remarks_from_sheet": "- Wear sporty comfortable clothes and shoes - Bottled Water will be provided during the race - You will need a smartphone for this event",
+     "label": "+ Lunch & handcraft"
+    }
+   ],
+   "pending": false
+  },
+  {
+   "slug": "blossom-street-art",
+   "category": "scavenger-hunt",
+   "title": "Blossom & Street Art Adventure",
+   "video": "AdMStPJYS9E",
+   "versions": [
+    {
+     "sheet_name": "The Blossom & Street Art Adventure",
+     "duration": "Approx. 3 hours",
+     "area": "Yodpiman / Flower Market Songwat Street China Town",
+     "tiers": [
+      {
+       "group": "10–20",
+       "price_thb": 2800
+      },
+      {
+       "group": "21–50",
+       "price_thb": 2500
+      },
+      {
+       "group": "51–100",
+       "price_thb": 2100
+      }
+     ],
+     "description_from_sheet": "Experience the best of Bangkok in one unforgettable team adventure—explore the vibrant Flower Market with a fun Flower Hunt, create your own traditional flower bracelet, ride an authentic public tuk-tuk, and complete exciting scavenger hunt missions through the creative streets of Songwat and the bustling alleys of Chinatown. Designed to promote teamwork, creativity, and problem-solving, this unique experience blends Thai culture, urban exploration, and friendly competition.",
+     "remarks_from_sheet": "- Wear sporty comfortable clothes and shoes - Initial Meeting point can be at your Hotel/Office - Bottled Water will be provided during the race",
+     "label": "Half day"
+    }
+   ],
+   "pending": false
+  },
+  {
+   "slug": "custom-scavenger-hunt",
+   "category": "scavenger-hunt",
+   "title": "Custom Scavenger Hunt",
+   "versions": [
+    {
+     "sheet_name": "Scavenger Hunt - Customized Experience",
+     "duration": "Half Day (3-4 Hours)",
+     "area": "N/A",
+     "tiers": [
+      {
+       "group": "10–20",
+       "price_thb": 3000
+      },
+      {
+       "group": "21–50",
+       "price_thb": 2500
+      },
+      {
+       "group": "51–100",
+       "price_thb": 2000
+      },
+      {
+       "group": "101–200",
+       "price_thb": 1500
+      }
+     ],
+     "description_from_sheet": "Create your own unforgettable adventure with a fully personalized experience designed to suit your group's unique interests. From cultural explorations to culinary tours or bespoke team-building activities, we tailor every aspect to ensure your group’s needs are met. Perfect for those looking for a one-of-a-kind experience that combines team-building, fun, and exploration.",
+     "remarks_from_sheet": "- Wear sporty comfortable clothes and shoes - Initial Meeting point can be at your Hotel/Office - Bottled Water will be provided during the race",
+     "label": "Custom"
+    }
+   ],
+   "pending": false
+  },
+  {
+   "slug": "detective-dash",
+   "renamed_from": "detective-hunt",
+   "category": "detective-hunt",
+   "title": "Detective Dash",
+   "video": "B7hH3XnDRdE",
+   "versions": [
+    {
+     "sheet_name": "Detective Hunt (1 Team)",
+     "duration": "Approx. 3–4 hours",
+     "area": "Klong Toey Area",
+     "tiers": [
+      {
+       "group": "5–10",
+       "price_thb": 3248
+      },
+      {
+       "group": "11–15",
+       "price_thb": 2355
+      }
+     ],
+     "description_from_sheet": "it's an exciting adventure filled with thrilling detective games. But it's not your typical hunt. We've put in a lot of effort, collaborating with a team of international gamification experts, to create something truly special. Our goal was to blend the best elements from different types of trails and hunts into a one-of-a-kind, engaging detective experience.",
+     "remarks_from_sheet": "- Wear comfortable clothes and shoes - Initial Meeting point can be at your Hotel/Office - Water can be provided during the activity",
+     "label": "1 team"
+    },
+    {
+     "sheet_name": "Detective Hunt (2 Team)",
+     "duration": "Approx. 3–4 hours",
+     "area": "Klong Toey Area",
+     "tiers": [
+      {
+       "group": "10–15",
+       "price_thb": 3008
+      }
+     ],
+     "description_from_sheet": "it's an exciting adventure filled with thrilling detective games. But it's not your typical hunt. We've put in a lot of effort, collaborating with a team of international gamification experts, to create something truly special. Our goal was to blend the best elements from different types of trails and hunts into a one-of-a-kind, engaging detective experience.",
+     "remarks_from_sheet": "- Wear comfortable clothes and shoes - Initial Meeting point can be at your Hotel/Office - Water can be provided during the activity",
+     "label": "2 teams"
+    },
+    {
+     "sheet_name": "Detective Hunt (3 Team)",
+     "duration": "Approx. 3–4 hours",
+     "area": "Klong Toey Area",
+     "tiers": [
+      {
+       "group": "10–15",
+       "price_thb": 2850
+      }
+     ],
+     "description_from_sheet": "it's an exciting adventure filled with thrilling detective games. But it's not your typical hunt. We've put in a lot of effort, collaborating with a team of international gamification experts, to create something truly special. Our goal was to blend the best elements from different types of trails and hunts into a one-of-a-kind, engaging detective experience.",
+     "remarks_from_sheet": "- Wear sporty comfortable clothes and shoes - Initial Meeting point can be at your Hotel/Office - Bottled Water can be provided during the activity",
+     "label": "3 teams"
+    }
+   ],
+   "pending": false
+  },
+  {
+   "slug": "classic-escape-room",
+   "renamed_from": "escape-room",
+   "category": "escape-rooms",
+   "title": "Classic Escape Room",
+   "versions": [
+    {
+     "sheet_name": "Escape Room",
+     "duration": "Approx. 1 hour",
+     "area": "Sukhumvit Area",
+     "tiers": [
+      {
+       "group": "15–20",
+       "price_thb": 2500
+      }
+     ],
+     "description_from_sheet": "An immersive escape room experience that seamlessly combines challenging puzzles, creative problem-solving, and collaborative gameplay, carefully designed to strengthen communication, teamwork, and critical thinking while creating an engaging and memorable adventure. Recommended for groups of all kinds.",
+     "remarks_from_sheet": "- Wear comfortable clothes and shoes - Initial Meeting point can be at your Hotel/Office - Water can be provided during the activity",
+     "label": "1 hour"
+    }
+   ],
+   "pending": false
+  },
+  {
+   "slug": "table-escape-room",
+   "renamed_from": "escape-table",
+   "category": "escape-rooms",
+   "title": "Table Escape Room",
+   "versions": [
+    {
+     "sheet_name": "Escape Table",
+     "duration": "Approx. 1.5 hours",
+     "area": "at your venue",
+     "tiers": [
+      {
+       "group": "10–20",
+       "price_thb": 3200
+      },
+      {
+       "group": "21–50",
+       "price_thb": 3000
+      },
+      {
+       "group": "51–100",
+       "price_thb": 2800
+      },
+      {
+       "group": "101–150",
+       "price_thb": 2600
+      }
+     ],
+     "description_from_sheet": "A fun and immersive tabletop escape room that brings puzzles, hidden clues, and exciting challenges directly to your table. Designed to boost teamwork, communication, and problem-solving as teams race to unlock the final safe. Perfect for corporate groups of all kinds.",
+     "remarks_from_sheet": "- Wear comfortable clothes and shoes - Initial Meeting point can be at your Hotel/Office - Water can be provided during the activity",
+     "label": "1 hour"
+    }
+   ],
+   "pending": false
+  },
+  {
+   "slug": "bank-escape",
+   "listed_in": "escape-rooms",
+   "category": "detective-hunt",
+   "title": "Bank Escape",
+   "versions": [
+    {
+     "sheet_name": "Bank Escape (1 Team)",
+     "duration": "Approx. 1–1.5 hours",
+     "area": "Sukhumvit Area",
+     "tiers": [
+      {
+       "group": "5–10",
+       "price_thb": 1200
+      },
+      {
+       "group": "11–15",
+       "price_thb": 1000
+      },
+      {
+       "group": "16–20",
+       "price_thb": 800
+      }
+     ],
+     "description_from_sheet": "A thrilling bank escape experience that seamlessly combines immersive challenges, strategic puzzles, and collaborative missions, carefully designed to strengthen communication, sharpen problem-solving skills, and foster teamwork in a high-pressure environment. Recommended for groups seeking an engaging and unforgettable team experience.",
+     "remarks_from_sheet": "- Wear sporty comfortable clothes and shoes - Initial Meeting point can be at your Hotel/Office - Bottled Water will be provided during the race",
+     "label": "1 team"
+    },
+    {
+     "sheet_name": "Bank Escape (2 Team)",
+     "duration": "Approx. 1–1.5 hours",
+     "area": "Sukhumvit Area",
+     "tiers": [
+      {
+       "group": "10–20",
+       "price_thb": 1200
+      },
+      {
+       "group": "21–30",
+       "price_thb": 1000
+      },
+      {
+       "group": "31–45",
+       "price_thb": 800
+      }
+     ],
+     "description_from_sheet": "A thrilling bank escape experience that seamlessly combines immersive challenges, strategic puzzles, and collaborative missions, carefully designed to strengthen communication, sharpen problem-solving skills, and foster teamwork in a high-pressure environment. Recommended for groups seeking an engaging and unforgettable team experience.",
+     "remarks_from_sheet": "- Wear sporty comfortable clothes and shoes - Initial Meeting point can be at your Hotel/Office - Bottled Water will be provided during the race",
+     "label": "2 teams"
+    },
+    {
+     "sheet_name": "Bank Escape (3 Team)",
+     "duration": "Approx. 1–1.5 hours",
+     "area": "Sukhumvit Area",
+     "tiers": [
+      {
+       "group": "15–30",
+       "price_thb": 1200
+      },
+      {
+       "group": "31–45",
+       "price_thb": 1000
+      },
+      {
+       "group": "46–60",
+       "price_thb": 800
+      }
+     ],
+     "description_from_sheet": "A thrilling bank escape experience that seamlessly combines immersive challenges, strategic puzzles, and collaborative missions, carefully designed to strengthen communication, sharpen problem-solving skills, and foster teamwork in a high-pressure environment. Recommended for groups seeking an engaging and unforgettable team experience.",
+     "remarks_from_sheet": "- Wear sporty comfortable clothes and shoes - Initial Meeting point can be at your Hotel/Office - Bottled Water will be provided during the race",
+     "label": "3 teams"
+    }
+   ],
+   "pending": false
+  },
+  {
+   "slug": "wine-cluedo",
+   "category": "detective-hunt",
+   "title": "Wine Cluedo",
+   "video": "vCg2j83x25c",
+   "versions": [
+    {
+     "duration": "Approx. 1–1.5 hours",
+     "area": "At your venue",
+     "tiers": [
+      {
+       "group": "10–20",
+       "price_thb": 4500
+      }
+     ],
+     "label": "1 team"
+    },
+    {
+     "duration": "Approx. 1–1.5 hours",
+     "area": "At your venue",
+     "tiers": [
+      {
+       "group": "10–20",
+       "price_thb": 5000
+      },
+      {
+       "group": "21–30",
+       "price_thb": 4500
+      }
+     ],
+     "label": "2 teams"
+    },
+    {
+     "duration": "Approx. 1–1.5 hours",
+     "area": "At your venue",
+     "tiers": [
+      {
+       "group": "21–30",
+       "price_thb": 5000
+      },
+      {
+       "group": "31–40",
+       "price_thb": 4500
+      }
+     ],
+     "label": "3 teams"
+    }
+   ],
+   "pending": false,
+   "note": "Client rates (THB per person, excl. VAT) from Ben, Part 11. Never the \"Agent Rate\" column."
+  },
+  {
+   "slug": "gps-hunt",
+   "category": "gps-hunt",
+   "title": "GPS Hunt",
+   "versions": [],
+   "pending": true
+  },
+  {
+   "slug": "night-trail",
+   "category": "night-hunts",
+   "title": "Night Trail",
+   "video": "J90DWRKp8Ow",
+   "versions": [
+    {
+     "sheet_name": "Amazing Adventure - Night Trail",
+     "duration": "Approx. 4 hours",
+     "area": "Pak Klong Talad",
+     "tiers": [
+      {
+       "group": "10–20",
+       "price_thb": 3750
+      },
+      {
+       "group": "21–50",
+       "price_thb": 3500
+      },
+      {
+       "group": "51–100",
+       "price_thb": 3250
+      }
+     ],
+     "description_from_sheet": "Packed with fun and engaging challenges, it's made for guests who would like to end the tour with a festive dinner at our private venue on the river peer Enjoy our Thai cocktail class, our singing session with a private live band group and a delicious dinner while admiring the sunset over the Chaopraya temples !",
+     "remarks_from_sheet": "- Wear sporty comfortable clothes and shoes - Initial Meeting point can be at your Hotel/Office - Prepare spare shirts to change",
+     "label": "Half day"
+    }
+   ],
+   "pending": false
+  },
+  {
+   "slug": "night-food-tuk-tuk",
+   "category": "night-hunts",
+   "title": "Night Food Tuk Tuk",
+   "video": "ydGG5B6hGTA",
+   "versions": [
+    {
+     "sheet_name": "Amazing Adventure - Night Food Tuk Tuk Experience",
+     "duration": "Approx. 3 hours",
+     "area": "China Town",
+     "tiers": [
+      {
+       "group": "10–20",
+       "price_thb": 3500
+      },
+      {
+       "group": "21–50",
+       "price_thb": 3000
+      },
+      {
+       "group": "51–100",
+       "price_thb": 2500
+      }
+     ],
+     "description_from_sheet": "Experience Bangkok like never before with the Tuktuk Food Route, an evening adventure that blends culture, local cuisine, and lively city exploration. Travel by Thailand’s iconic tuk tuks as you cook local food, discover hidden street-food gems in Chinatown, and enjoy charming Thai desserts along the way. A perfect blend of flavors, adventure, and teamwork—all in one unforgettable night.",
+     "remarks_from_sheet": "- Wear sporty comfortable clothes and shoes - Perfect for someone foodie who wants to explore at night",
+     "label": "Food tour"
+    },
+    {
+     "sheet_name": "Amazing Adventure - Night Food Tuk Tuk Experience + Dinner",
+     "duration": "Approx. 3 hours",
+     "area": "China Town",
+     "tiers": [
+      {
+       "group": "10–20",
+       "price_thb": 4500
+      },
+      {
+       "group": "21–50",
+       "price_thb": 4000
+      },
+      {
+       "group": "51–100",
+       "price_thb": 3500
+      }
+     ],
+     "description_from_sheet": "Experience Bangkok like never before with the Tuktuk Food Route, an evening adventure that blends culture, local cuisine, and lively city exploration. Travel by Thailand’s iconic tuk tuks as you cook local food, discover hidden street-food gems in Chinatown, and enjoy charming Thai desserts along the way-ending with a relaxing dinner near the Chao Phraya River. A perfect blend of flavors, adventure, and teamwork—all in one unforgettable night.",
+     "remarks_from_sheet": "- Wear sporty comfortable clothes and shoes - Initial Meeting point can be at your Hotel/Office - Prepare spare shirts to change",
+     "label": "+ Dinner"
+    }
+   ],
+   "pending": false
+  }
+ ],
+ "notes": [
+  "Prices are per person in THB, by group size, from the sheet. Do not invent prices.",
+  "Activities with pending=true have no data yet (Kids Amazing Race, GPS Hunt): show [PRICE]-style placeholders only in admin, and an 'Ask for a quote' card on the site.",
+  "Rewrite description_from_sheet into short plain English for the page; keep facts (areas, challenge counts, inclusions).",
+  "Escape Table last tier confirmed by Ben: 101–150 at 2,600 (Part 4).",
+  "Part 6: Escape Room → Classic Escape Room (classic-escape-room), Escape Table → Table Escape Room (table-escape-room); \"renamed_from\" lets the import and b2) find the existing pages."
+ ],
+ "retired": [
+  {
+   "slug": "bangkok-boat-race",
+   "category": "amazing-race",
+   "to": "chao-phraya-boat-race",
+   "also": [
+    "canal-boat-race"
+   ],
+   "note": "Split into Chao Phraya Boat Race and Canal Boat Race (Part 11): b2 sets the old page to Draft, 301 to the Chao Phraya page."
+  }
+ ]
+}
